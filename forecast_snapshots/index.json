@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-11-29T07:31:50+09:00",
+  "generatedAt": "2026-11-29T11:08:56+09:00",
   "retentionDays": 21,
   "maxPerDay": 16,
   "dates": [
@@ -588,12 +588,12 @@
     {
       "date": "2026-11-29",
       "path": "forecast_snapshots/2026-11-29/index.json",
-      "snapshotCount": 12,
+      "snapshotCount": 13,
       "latest": {
         "targetDate": "2026-11-29",
-        "generatedAt": "2026-11-29T07:31:50+09:00",
+        "generatedAt": "2026-11-29T11:08:56+09:00",
         "runType": "intraday",
-        "path": "forecast_snapshots/2026-11-29/2026-11-29T07-31-50-09-00.json",
+        "path": "forecast_snapshots/2026-11-29/2026-11-29T11-08-56-09-00.json",
         "model": {
           "name": "lgbm_quantile_q50_intraday_residual",
           "version": "mvp-1",
@@ -602,27 +602,27 @@
           "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
         },
         "peak": {
-          "forecastMw": 31392.5,
+          "forecastMw": 31244.3,
           "at": "2026-11-29T18:00:00+09:00",
           "interval": {
-            "p95Lower": 27642.5,
-            "p95Upper": 34177.4
+            "p95Lower": 27494.3,
+            "p95Upper": 34050.6
           }
         },
-        "observedActualHoursAtGeneration": 7,
+        "observedActualHoursAtGeneration": 11,
         "fallbackActualHoursAtGeneration": 0,
-        "lastObservedActualHour": 6
+        "lastObservedActualHour": 10
       }
     },
     {
       "date": "2026-11-30",
       "path": "forecast_snapshots/2026-11-30/index.json",
-      "snapshotCount": 4,
+      "snapshotCount": 5,
       "latest": {
         "targetDate": "2026-11-30",
-        "generatedAt": "2026-11-29T07:31:50+09:00",
+        "generatedAt": "2026-11-29T11:08:56+09:00",
         "runType": "intraday",
-        "path": "forecast_snapshots/2026-11-30/2026-11-29T07-31-50-09-00.json",
+        "path": "forecast_snapshots/2026-11-30/2026-11-29T11-08-56-09-00.json",
         "model": {
           "name": "lgbm_quantile_q50",
           "version": "mvp-1",
@@ -631,11 +631,11 @@
           "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
         },
         "peak": {
-          "forecastMw": 36636.3,
+          "forecastMw": 36990.0,
           "at": "2026-11-30T09:00:00+09:00",
           "interval": {
-            "p95Lower": 33992.1,
-            "p95Upper": 38288.9
+            "p95Lower": 34345.8,
+            "p95Upper": 38642.6
           }
         },
         "observedActualHoursAtGeneration": 0,
