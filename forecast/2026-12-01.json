@@ -165,51 +165,51 @@
     },
     {
       "ts": "2026-12-01T18:00:00+09:00",
-      "forecastMw": 34866.2,
-      "p95LowerMw": 32252.4,
-      "p95UpperMw": 38616.2,
-      "p99LowerMw": 29638.7,
-      "p99UpperMw": 42366.2
+      "forecastMw": 34460.8,
+      "p95LowerMw": 31891.9,
+      "p95UpperMw": 38210.8,
+      "p99LowerMw": 29323.0,
+      "p99UpperMw": 41960.8
     },
     {
       "ts": "2026-12-01T19:00:00+09:00",
-      "forecastMw": 34629.3,
-      "p95LowerMw": 31758.5,
-      "p95UpperMw": 37172.3,
-      "p99LowerMw": 28887.7,
-      "p99UpperMw": 39715.3
+      "forecastMw": 34317.2,
+      "p95LowerMw": 31416.7,
+      "p95UpperMw": 36979.2,
+      "p99LowerMw": 28516.2,
+      "p99UpperMw": 39641.2
     },
     {
       "ts": "2026-12-01T20:00:00+09:00",
-      "forecastMw": 33869.2,
-      "p95LowerMw": 30976.3,
-      "p95UpperMw": 36047.3,
-      "p99LowerMw": 28083.4,
-      "p99UpperMw": 38225.4
+      "forecastMw": 33717.0,
+      "p95LowerMw": 31319.0,
+      "p95UpperMw": 36106.6,
+      "p99LowerMw": 28921.0,
+      "p99UpperMw": 38496.2
     },
     {
       "ts": "2026-12-01T21:00:00+09:00",
-      "forecastMw": 31702.9,
-      "p95LowerMw": 30236.8,
-      "p95UpperMw": 34048.7,
-      "p99LowerMw": 28770.7,
-      "p99UpperMw": 36394.4
+      "forecastMw": 31740.8,
+      "p95LowerMw": 30285.2,
+      "p95UpperMw": 33798.9,
+      "p99LowerMw": 28829.6,
+      "p99UpperMw": 35857.0
     },
     {
       "ts": "2026-12-01T22:00:00+09:00",
-      "forecastMw": 30303.6,
-      "p95LowerMw": 29416.0,
-      "p95UpperMw": 31084.8,
-      "p99LowerMw": 28528.4,
-      "p99UpperMw": 31866.0
+      "forecastMw": 30365.1,
+      "p95LowerMw": 28948.3,
+      "p95UpperMw": 31250.6,
+      "p99LowerMw": 27531.5,
+      "p99UpperMw": 32136.1
     },
     {
       "ts": "2026-12-01T23:00:00+09:00",
-      "forecastMw": 28704.6,
-      "p95LowerMw": 27709.2,
-      "p95UpperMw": 29485.8,
-      "p99LowerMw": 26713.8,
-      "p99UpperMw": 30267.0
+      "forecastMw": 28744.3,
+      "p95LowerMw": 27710.3,
+      "p95UpperMw": 29525.5,
+      "p99LowerMw": 26676.3,
+      "p99UpperMw": 30306.8
     }
   ],
   "intervalCalibration": {
@@ -217,7 +217,7 @@
     "availability": "insufficient_history",
     "method": "lead_aware_conformal_target_width",
     "source": "finalized_actual_vs_issued_forecast",
-    "issuedAt": "2026-12-01T15:57:51+09:00",
+    "issuedAt": "2026-12-01T18:59:07+09:00",
     "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3",
     "servingPolicyFingerprint": "ba4d14312e56659c46a87b8e9c13750b51e93334dcb59661b8d37e6f2d0647bc",
     "floorsMwByTimeBand": {},
@@ -499,7 +499,7 @@
           "application": "native_fallback"
         },
         "16": {
-          "leadBand": "0_2h",
+          "leadBand": null,
           "timeBand": "late_afternoon",
           "groups": {
             "same_regime": {
@@ -516,7 +516,7 @@
           "application": "native_fallback"
         },
         "17": {
-          "leadBand": "0_2h",
+          "leadBand": null,
           "timeBand": "late_afternoon",
           "groups": {
             "same_regime": {
@@ -533,7 +533,7 @@
           "application": "native_fallback"
         },
         "18": {
-          "leadBand": "2_4h",
+          "leadBand": null,
           "timeBand": "late_afternoon",
           "groups": {
             "same_regime": {
@@ -550,7 +550,7 @@
           "application": "native_fallback"
         },
         "19": {
-          "leadBand": "2_4h",
+          "leadBand": "0_2h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -567,7 +567,7 @@
           "application": "native_fallback"
         },
         "20": {
-          "leadBand": "4_8h",
+          "leadBand": "0_2h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -584,7 +584,7 @@
           "application": "native_fallback"
         },
         "21": {
-          "leadBand": "4_8h",
+          "leadBand": "2_4h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -601,7 +601,7 @@
           "application": "native_fallback"
         },
         "22": {
-          "leadBand": "4_8h",
+          "leadBand": "2_4h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -662,7 +662,10 @@
       11,
       12,
       13,
-      14
+      14,
+      15,
+      16,
+      17
     ]
   }
 }
