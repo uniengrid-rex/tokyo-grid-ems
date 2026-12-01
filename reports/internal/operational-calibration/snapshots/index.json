@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-01T14:13:25+09:00",
+  "generatedAt": "2026-12-01T14:47:17+09:00",
   "retentionDays": 14,
   "maxPerDay": 24,
   "dates": [
@@ -637,21 +637,20 @@
     {
       "date": "2026-12-01",
       "path": "reports/internal/operational-calibration/snapshots/2026-12-01/index.json",
-      "snapshotCount": 2,
+      "snapshotCount": 3,
       "latest": {
         "date": "2026-12-01",
-        "generatedAt": "2026-12-01T14:13:25+09:00",
-        "path": "reports/internal/operational-calibration/snapshots/2026-12-01/2026-12-01T14-13-25-09-00.json",
+        "generatedAt": "2026-12-01T14:47:17+09:00",
+        "path": "reports/internal/operational-calibration/snapshots/2026-12-01/2026-12-01T14-47-17-09-00.json",
         "model": "lgbm_quantile_q50",
         "applied": true,
         "observedHours": 14,
         "fallbackActualHours": 0,
         "lastObservedHour": 13,
-        "baseAdjustmentMw": 377.9,
+        "baseAdjustmentMw": 206.8,
         "appliedDayBiasMw": 0.0,
         "appliedRegimeReason": [
-          "intraday_observed_residual",
-          "afternoon_positive_residual_carryover_damping"
+          "intraday_observed_residual"
         ],
         "sourceConfidence": {
           "level": "observed",
@@ -679,7 +678,7 @@
         "negResidualRecoveryDampingApplied": false,
         "residualCarryoverHours": 10,
         "changedForecastHours": 24,
-        "maxAbsCalibrationDeltaMw": 319.8
+        "maxAbsCalibrationDeltaMw": 206.8
       }
     }
   ]
