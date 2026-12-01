@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-01T18:59:18+09:00",
+  "generatedAt": "2026-12-02T02:31:20+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-01T18:59:18+09:00",
+    "generatedAt": "2026-12-02T02:31:20+09:00",
     "date": "2026-11-30",
     "availability": "ok",
     "model": {
@@ -208,66 +208,6 @@
     ]
   },
   "reports": [
-    {
-      "date": "2026-11-17",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 20,
-        "modelMaeMw": 1293.8,
-        "tepcoMaeMw": 423.0,
-        "modelWapePct": 4.08,
-        "tepcoWapePct": 1.33,
-        "modelRmseMw": 1677.2,
-        "tepcoRmseMw": 626.2,
-        "modelMaxErrorMw": 3001.1,
-        "tepcoMaxErrorMw": 1420.0,
-        "modelMaxErrorHour": 10,
-        "tepcoMaxErrorHour": 9,
-        "maeGapMw": 870.8,
-        "wapeGapPct": 2.75,
-        "verdict": "tepco_better",
-        "modelWins": 4,
-        "tepcoWins": 16,
-        "ties": 0,
-        "modelAdvantageHours": 4,
-        "tepcoAdvantageHours": 16,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.2
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 870.8,
-            "wapeGapPct": 2.75
-          }
-        },
-        {
-          "code": "morning_ramp_underestimated",
-          "severity": "warning",
-          "title": "Morning demand rose faster than the model expected.",
-          "evidence": {
-            "band": "06-10",
-            "modelBiasMw": -1454.2
-          }
-        },
-        {
-          "code": "daytime_level_underestimated",
-          "severity": "warning",
-          "title": "Daytime demand level was underestimated.",
-          "evidence": {
-            "band": "11-15",
-            "modelBiasMw": -2132.0
-          }
-        }
-      ]
-    },
     {
       "date": "2026-11-18",
       "availability": "ok",

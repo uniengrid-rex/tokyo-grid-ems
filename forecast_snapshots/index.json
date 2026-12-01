@@ -1,39 +1,10 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-01T18:59:07+09:00",
+  "generatedAt": "2026-12-02T02:31:11+09:00",
   "retentionDays": 21,
   "maxPerDay": 16,
   "dates": [
-    {
-      "date": "2026-11-11",
-      "path": "forecast_snapshots/2026-11-11/index.json",
-      "snapshotCount": 16,
-      "latest": {
-        "targetDate": "2026-11-11",
-        "generatedAt": "2026-11-11T19:42:00+09:00",
-        "runType": "intraday",
-        "path": "forecast_snapshots/2026-11-11/2026-11-11T19-42-00-09-00.json",
-        "model": {
-          "name": "lgbm_quantile_q50_intraday_residual",
-          "version": "mvp-1",
-          "nWeeks": 12,
-          "contract": "v14-r2-source-robust-day-ahead",
-          "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
-        },
-        "peak": {
-          "forecastMw": 37326.6,
-          "at": "2026-11-11T09:00:00+09:00",
-          "interval": {
-            "p95Lower": 33576.6,
-            "p95Upper": 40813.7
-          }
-        },
-        "observedActualHoursAtGeneration": 19,
-        "fallbackActualHoursAtGeneration": 0,
-        "lastObservedActualHour": 18
-      }
-    },
     {
       "date": "2026-11-12",
       "path": "forecast_snapshots/2026-11-12/index.json",
@@ -617,12 +588,41 @@
     {
       "date": "2026-12-02",
       "path": "forecast_snapshots/2026-12-02/index.json",
-      "snapshotCount": 5,
+      "snapshotCount": 6,
       "latest": {
         "targetDate": "2026-12-02",
-        "generatedAt": "2026-12-01T18:59:07+09:00",
+        "generatedAt": "2026-12-02T02:31:11+09:00",
         "runType": "intraday",
-        "path": "forecast_snapshots/2026-12-02/2026-12-01T18-59-07-09-00.json",
+        "path": "forecast_snapshots/2026-12-02/2026-12-02T02-31-11-09-00.json",
+        "model": {
+          "name": "lgbm_quantile_q50_intraday_residual",
+          "version": "mvp-1",
+          "nWeeks": 12,
+          "contract": "v14-r2-source-robust-day-ahead",
+          "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
+        },
+        "peak": {
+          "forecastMw": 34461.1,
+          "at": "2026-12-02T09:00:00+09:00",
+          "interval": {
+            "p95Lower": 32587.7,
+            "p95Upper": 37458.6
+          }
+        },
+        "observedActualHoursAtGeneration": 2,
+        "fallbackActualHoursAtGeneration": 0,
+        "lastObservedActualHour": 1
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "path": "forecast_snapshots/2026-12-03/index.json",
+      "snapshotCount": 1,
+      "latest": {
+        "targetDate": "2026-12-03",
+        "generatedAt": "2026-12-02T02:31:11+09:00",
+        "runType": "intraday",
+        "path": "forecast_snapshots/2026-12-03/2026-12-02T02-31-11-09-00.json",
         "model": {
           "name": "lgbm_quantile_q50",
           "version": "mvp-1",
@@ -631,11 +631,11 @@
           "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
         },
         "peak": {
-          "forecastMw": 34995.3,
-          "at": "2026-12-02T09:00:00+09:00",
+          "forecastMw": 36668.1,
+          "at": "2026-12-03T17:00:00+09:00",
           "interval": {
-            "p95Lower": 33128.8,
-            "p95Upper": 37981.8
+            "p95Lower": 32918.1,
+            "p95Upper": 39202.2
           }
         },
         "observedActualHoursAtGeneration": 0,
