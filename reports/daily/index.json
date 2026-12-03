@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-03T11:00:13+09:00",
+  "generatedAt": "2026-12-04T01:56:53+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-03T11:00:13+09:00",
+    "generatedAt": "2026-12-04T01:56:53+09:00",
     "date": "2026-12-02",
     "availability": "ok",
     "model": {
@@ -217,66 +217,6 @@
     ]
   },
   "reports": [
-    {
-      "date": "2026-11-19",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 20,
-        "modelMaeMw": 749.8,
-        "tepcoMaeMw": 183.5,
-        "modelWapePct": 2.6,
-        "tepcoWapePct": 0.64,
-        "modelRmseMw": 855.2,
-        "tepcoRmseMw": 246.3,
-        "modelMaxErrorMw": 1702.2,
-        "tepcoMaxErrorMw": 540.0,
-        "modelMaxErrorHour": 0,
-        "tepcoMaxErrorHour": 8,
-        "maeGapMw": 566.3,
-        "wapeGapPct": 1.96,
-        "verdict": "tepco_better",
-        "modelWins": 1,
-        "tepcoWins": 19,
-        "ties": 0,
-        "modelAdvantageHours": 1,
-        "tepcoAdvantageHours": 19,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.05
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 566.3,
-            "wapeGapPct": 1.96
-          }
-        },
-        {
-          "code": "morning_ramp_overestimated",
-          "severity": "info",
-          "title": "Morning demand was lower than the model expected.",
-          "evidence": {
-            "band": "06-10",
-            "modelBiasMw": 824.0
-          }
-        },
-        {
-          "code": "afternoon_plateau_underestimated",
-          "severity": "warning",
-          "title": "Late afternoon demand stayed higher than the model expected.",
-          "evidence": {
-            "band": "16-18",
-            "modelBiasMw": -584.6
-          }
-        }
-      ]
-    },
     {
       "date": "2026-11-20",
       "availability": "ok",
