@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-04T06:01:34+09:00",
+  "generatedAt": "2026-12-04T11:05:24+09:00",
   "retentionDays": 14,
   "maxPerDay": 24,
   "dates": [
@@ -632,27 +632,29 @@
     {
       "date": "2026-12-04",
       "path": "reports/internal/operational-calibration/snapshots/2026-12-04/index.json",
-      "snapshotCount": 4,
+      "snapshotCount": 5,
       "latest": {
         "date": "2026-12-04",
-        "generatedAt": "2026-12-04T06:01:34+09:00",
-        "path": "reports/internal/operational-calibration/snapshots/2026-12-04/2026-12-04T06-01-34-09-00.json",
+        "generatedAt": "2026-12-04T11:05:24+09:00",
+        "path": "reports/internal/operational-calibration/snapshots/2026-12-04/2026-12-04T11-05-24-09-00.json",
         "model": "lgbm_quantile_q50",
         "applied": true,
-        "observedHours": 5,
+        "observedHours": 10,
         "fallbackActualHours": 0,
-        "lastObservedHour": 4,
-        "baseAdjustmentMw": -318.1,
+        "lastObservedHour": 9,
+        "baseAdjustmentMw": -809.4,
         "appliedDayBiasMw": 0.0,
         "appliedRegimeReason": [
-          "intraday_observed_residual"
+          "intraday_observed_residual",
+          "morning_ramp_continuity_guard",
+          "morning_observed_anchor_cap"
         ],
         "sourceConfidence": {
           "level": "observed",
-          "actualHours": 5,
-          "usableObservedHours": 5,
+          "actualHours": 10,
+          "usableObservedHours": 10,
           "fallbackIgnoredHours": 0,
-          "missingHours": 19
+          "missingHours": 14
         },
         "businessTypeTransitionPriorApplied": false,
         "businessTypeTransitionApplied": false,
@@ -660,20 +662,20 @@
         "positiveResidualSlopeDampingApplied": false,
         "positiveResidualSlopeDampingFactor": 1.0,
         "positiveResidualSlopeDampingMaxMw": 0.0,
-        "morningRampContinuityGuardApplied": false,
-        "morningRampContinuityMaxRestoreMw": 0.0,
+        "morningRampContinuityGuardApplied": true,
+        "morningRampContinuityMaxRestoreMw": 700.0,
         "morningObservedRampFloorApplied": false,
         "morningObservedRampFloorMaxLiftMw": 0.0,
-        "morningObservedAnchorCapApplied": false,
-        "morningObservedAnchorCapMaxReductionMw": 0.0,
+        "morningObservedAnchorCapApplied": true,
+        "morningObservedAnchorCapMaxReductionMw": 1000.0,
         "afternoonObservedAnchorCapApplied": false,
         "afternoonObservedAnchorCapMaxReductionMw": 0.0,
         "eveningDeclineContinuityGuardApplied": false,
         "eveningDeclineContinuityMaxReductionMw": 0.0,
         "negResidualRecoveryDampingApplied": false,
-        "residualCarryoverHours": 19,
+        "residualCarryoverHours": 14,
         "changedForecastHours": 24,
-        "maxAbsCalibrationDeltaMw": 318.1
+        "maxAbsCalibrationDeltaMw": 1551.1
       }
     }
   ]
