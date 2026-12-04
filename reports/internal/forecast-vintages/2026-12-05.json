@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "timezone": "Asia/Tokyo",
+  "targetDate": "2026-12-05",
+  "sourceContract": {
+    "tepco": "published_forecast_captured_at_run_time",
+    "model": "served_forecast_captured_at_same_run_time",
+    "sourceMayRevisePastValues": true,
+    "pastRevisionsApplied": false
+  },
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-05T07:14:21+09:00",
+      "captureOrigin": "live_pipeline",
+      "runType": "intraday",
+      "modelName": "lgbm_quantile_q50_intraday_residual",
+      "series": [
+        {
+          "ts": "2026-12-05T08:00:00+09:00",
+          "hour": 8,
+          "leadMinutes": 45.6,
+          "modelForecastMw": 30375.7,
+          "tepcoForecastMw": 29850.0
+        },
+        {
+          "ts": "2026-12-05T09:00:00+09:00",
+          "hour": 9,
+          "leadMinutes": 105.7,
+          "modelForecastMw": 30274.5,
+          "tepcoForecastMw": 30100.0
+        },
+        {
+          "ts": "2026-12-05T10:00:00+09:00",
+          "hour": 10,
+          "leadMinutes": 165.7,
+          "modelForecastMw": 29706.2,
+          "tepcoForecastMw": 29430.0
+        },
+        {
+          "ts": "2026-12-05T11:00:00+09:00",
+          "hour": 11,
+          "leadMinutes": 225.7,
+          "modelForecastMw": 28541.1,
+          "tepcoForecastMw": 28790.0
+        },
+        {
+          "ts": "2026-12-05T12:00:00+09:00",
+          "hour": 12,
+          "leadMinutes": 285.6,
+          "modelForecastMw": 27504.9,
+          "tepcoForecastMw": 27760.0
+        },
+        {
+          "ts": "2026-12-05T13:00:00+09:00",
+          "hour": 13,
+          "leadMinutes": 345.6,
+          "modelForecastMw": 27515.0,
+          "tepcoForecastMw": 27250.0
+        },
+        {
+          "ts": "2026-12-05T14:00:00+09:00",
+          "hour": 14,
+          "leadMinutes": 405.6,
+          "modelForecastMw": 27406.0,
+          "tepcoForecastMw": 27220.0
+        },
+        {
+          "ts": "2026-12-05T15:00:00+09:00",
+          "hour": 15,
+          "leadMinutes": 465.6,
+          "modelForecastMw": 27339.5,
+          "tepcoForecastMw": 27490.0
+        },
+        {
+          "ts": "2026-12-05T16:00:00+09:00",
+          "hour": 16,
+          "leadMinutes": 525.6,
+          "modelForecastMw": 28803.3,
+          "tepcoForecastMw": 28450.0
+        },
+        {
+          "ts": "2026-12-05T17:00:00+09:00",
+          "hour": 17,
+          "leadMinutes": 585.6,
+          "modelForecastMw": 29456.1,
+          "tepcoForecastMw": 29460.0
+        },
+        {
+          "ts": "2026-12-05T18:00:00+09:00",
+          "hour": 18,
+          "leadMinutes": 645.6,
+          "modelForecastMw": 29476.7,
+          "tepcoForecastMw": 29920.0
+        },
+        {
+          "ts": "2026-12-05T19:00:00+09:00",
+          "hour": 19,
+          "leadMinutes": 705.6,
+          "modelForecastMw": 29385.7,
+          "tepcoForecastMw": 29810.0
+        },
+        {
+          "ts": "2026-12-05T20:00:00+09:00",
+          "hour": 20,
+          "leadMinutes": 765.6,
+          "modelForecastMw": 28872.4,
+          "tepcoForecastMw": 29370.0
+        },
+        {
+          "ts": "2026-12-05T21:00:00+09:00",
+          "hour": 21,
+          "leadMinutes": 825.6,
+          "modelForecastMw": 27914.2,
+          "tepcoForecastMw": 28460.0
+        },
+        {
+          "ts": "2026-12-05T22:00:00+09:00",
+          "hour": 22,
+          "leadMinutes": 885.6,
+          "modelForecastMw": 27177.2,
+          "tepcoForecastMw": 27360.0
+        },
+        {
+          "ts": "2026-12-05T23:00:00+09:00",
+          "hour": 23,
+          "leadMinutes": 945.6,
+          "modelForecastMw": 25685.7,
+          "tepcoForecastMw": 25830.0
+        }
+      ]
+    }
+  ],
+  "snapshotCount": 1
+}
