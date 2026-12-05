@@ -173,43 +173,43 @@
     },
     {
       "ts": "2026-12-05T19:00:00+09:00",
-      "forecastMw": 30006.1,
-      "p95LowerMw": 27041.2,
-      "p95UpperMw": 31859.2,
-      "p99LowerMw": 24076.3,
-      "p99UpperMw": 33712.3
+      "forecastMw": 29691.1,
+      "p95LowerMw": 26748.8,
+      "p95UpperMw": 31530.1,
+      "p99LowerMw": 23806.5,
+      "p99UpperMw": 33369.1
     },
     {
       "ts": "2026-12-05T20:00:00+09:00",
-      "forecastMw": 29034.1,
-      "p95LowerMw": 27062.0,
-      "p95UpperMw": 30266.7,
-      "p99LowerMw": 25089.9,
-      "p99UpperMw": 31499.3
+      "forecastMw": 28841.2,
+      "p95LowerMw": 26879.6,
+      "p95UpperMw": 30067.2,
+      "p99LowerMw": 24918.0,
+      "p99UpperMw": 31293.2
     },
     {
       "ts": "2026-12-05T21:00:00+09:00",
-      "forecastMw": 27850.4,
-      "p95LowerMw": 25923.1,
-      "p95UpperMw": 29055.0,
-      "p99LowerMw": 23995.8,
-      "p99UpperMw": 30259.6
+      "forecastMw": 27725.0,
+      "p95LowerMw": 25721.6,
+      "p95UpperMw": 28977.1,
+      "p99LowerMw": 23718.2,
+      "p99UpperMw": 30229.2
     },
     {
       "ts": "2026-12-05T22:00:00+09:00",
-      "forecastMw": 26937.9,
-      "p95LowerMw": 25119.3,
-      "p95UpperMw": 28074.5,
-      "p99LowerMw": 23300.7,
-      "p99UpperMw": 29211.1
+      "forecastMw": 26839.6,
+      "p95LowerMw": 24908.8,
+      "p95UpperMw": 28046.4,
+      "p99LowerMw": 22978.0,
+      "p99UpperMw": 29253.2
     },
     {
       "ts": "2026-12-05T23:00:00+09:00",
-      "forecastMw": 25578.5,
-      "p95LowerMw": 24242.9,
-      "p95UpperMw": 26915.5,
-      "p99LowerMw": 22907.3,
-      "p99UpperMw": 28252.5
+      "forecastMw": 25430.8,
+      "p95LowerMw": 24079.2,
+      "p95UpperMw": 26756.6,
+      "p99LowerMw": 22727.6,
+      "p99UpperMw": 28082.4
     }
   ],
   "intervalCalibration": {
@@ -217,7 +217,7 @@
     "availability": "insufficient_history",
     "method": "lead_aware_conformal_target_width",
     "source": "finalized_actual_vs_issued_forecast",
-    "issuedAt": "2026-12-05T18:14:40+09:00",
+    "issuedAt": "2026-12-05T19:55:38+09:00",
     "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3",
     "servingPolicyFingerprint": "ba4d14312e56659c46a87b8e9c13750b51e93334dcb59661b8d37e6f2d0647bc",
     "floorsMwByTimeBand": {},
@@ -550,7 +550,7 @@
           "application": "native_fallback"
         },
         "19": {
-          "leadBand": "0_2h",
+          "leadBand": null,
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -584,7 +584,7 @@
           "application": "native_fallback"
         },
         "21": {
-          "leadBand": "2_4h",
+          "leadBand": "0_2h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -618,7 +618,7 @@
           "application": "native_fallback"
         },
         "23": {
-          "leadBand": "4_8h",
+          "leadBand": "2_4h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -665,7 +665,8 @@
       14,
       15,
       16,
-      17
+      17,
+      18
     ]
   }
 }
