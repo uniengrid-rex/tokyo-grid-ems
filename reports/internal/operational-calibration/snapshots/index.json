@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-08T22:28:12+09:00",
+  "generatedAt": "2026-12-08T23:12:26+09:00",
   "retentionDays": 14,
   "maxPerDay": 24,
   "dates": [
@@ -632,17 +632,17 @@
     {
       "date": "2026-12-08",
       "path": "reports/internal/operational-calibration/snapshots/2026-12-08/index.json",
-      "snapshotCount": 7,
+      "snapshotCount": 8,
       "latest": {
         "date": "2026-12-08",
-        "generatedAt": "2026-12-08T22:28:12+09:00",
-        "path": "reports/internal/operational-calibration/snapshots/2026-12-08/2026-12-08T22-28-12-09-00.json",
+        "generatedAt": "2026-12-08T23:12:26+09:00",
+        "path": "reports/internal/operational-calibration/snapshots/2026-12-08/2026-12-08T23-12-26-09-00.json",
         "model": "lgbm_quantile_q50",
         "applied": true,
-        "observedHours": 22,
+        "observedHours": 23,
         "fallbackActualHours": 0,
-        "lastObservedHour": 21,
-        "baseAdjustmentMw": -1116.6,
+        "lastObservedHour": 22,
+        "baseAdjustmentMw": -987.4,
         "appliedDayBiasMw": 0.0,
         "appliedRegimeReason": [
           "intraday_observed_residual",
@@ -650,10 +650,10 @@
         ],
         "sourceConfidence": {
           "level": "observed",
-          "actualHours": 22,
-          "usableObservedHours": 22,
+          "actualHours": 23,
+          "usableObservedHours": 23,
           "fallbackIgnoredHours": 0,
-          "missingHours": 2
+          "missingHours": 1
         },
         "businessTypeTransitionPriorApplied": false,
         "businessTypeTransitionApplied": false,
@@ -672,9 +672,9 @@
         "eveningDeclineContinuityGuardApplied": false,
         "eveningDeclineContinuityMaxReductionMw": 0.0,
         "negResidualRecoveryDampingApplied": false,
-        "residualCarryoverHours": 2,
+        "residualCarryoverHours": 1,
         "changedForecastHours": 24,
-        "maxAbsCalibrationDeltaMw": 1116.6
+        "maxAbsCalibrationDeltaMw": 987.4
       }
     }
   ]
