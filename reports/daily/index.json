@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-14T18:32:28+09:00",
+  "generatedAt": "2026-12-15T00:51:23+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-14T18:32:28+09:00",
+    "generatedAt": "2026-12-15T00:51:23+09:00",
     "date": "2026-12-13",
     "availability": "ok",
     "model": {
@@ -217,66 +217,6 @@
     ]
   },
   "reports": [
-    {
-      "date": "2026-11-30",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 22,
-        "modelMaeMw": 469.2,
-        "tepcoMaeMw": 267.7,
-        "modelWapePct": 1.43,
-        "tepcoWapePct": 0.82,
-        "modelRmseMw": 693.9,
-        "tepcoRmseMw": 350.3,
-        "modelMaxErrorMw": 1924.3,
-        "tepcoMaxErrorMw": 650.0,
-        "modelMaxErrorHour": 8,
-        "tepcoMaxErrorHour": 13,
-        "maeGapMw": 201.5,
-        "wapeGapPct": 0.61,
-        "verdict": "tepco_better",
-        "modelWins": 7,
-        "tepcoWins": 15,
-        "ties": 0,
-        "modelAdvantageHours": 7,
-        "tepcoAdvantageHours": 15,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.318
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 201.5,
-            "wapeGapPct": 0.61
-          }
-        },
-        {
-          "code": "morning_ramp_underestimated",
-          "severity": "warning",
-          "title": "Morning demand rose faster than the model expected.",
-          "evidence": {
-            "band": "06-10",
-            "modelBiasMw": -1116.2
-          }
-        },
-        {
-          "code": "large_single_hour_miss",
-          "severity": "warning",
-          "title": "One or more hours had a large model error.",
-          "evidence": {
-            "hour": 8,
-            "modelAbsErrorMw": 1924.3
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-02",
       "availability": "ok",
