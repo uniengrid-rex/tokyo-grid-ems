@@ -1,57 +1,57 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-16T23:11:28+09:00",
+  "generatedAt": "2026-12-17T07:25:38+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-16T23:11:28+09:00",
-    "date": "2026-12-15",
+    "generatedAt": "2026-12-17T07:25:38+09:00",
+    "date": "2026-12-16",
     "availability": "ok",
     "model": {
       "name": "lgbm_quantile_q50_intraday_residual",
       "family": "lgbm_quantile_q50"
     },
     "summary": {
-      "comparableHours": 21,
-      "modelMaeMw": 592.3,
-      "tepcoMaeMw": 303.8,
-      "modelWapePct": 1.66,
-      "tepcoWapePct": 0.85,
-      "modelRmseMw": 697.2,
-      "tepcoRmseMw": 380.0,
-      "modelMaxErrorMw": 1183.6,
-      "tepcoMaxErrorMw": 840.0,
-      "modelMaxErrorHour": 9,
-      "tepcoMaxErrorHour": 14,
-      "maeGapMw": 288.5,
-      "wapeGapPct": 0.81,
+      "comparableHours": 23,
+      "modelMaeMw": 827.3,
+      "tepcoMaeMw": 248.7,
+      "modelWapePct": 2.26,
+      "tepcoWapePct": 0.68,
+      "modelRmseMw": 1126.8,
+      "tepcoRmseMw": 324.7,
+      "modelMaxErrorMw": 2622.6,
+      "tepcoMaxErrorMw": 820.0,
+      "modelMaxErrorHour": 10,
+      "tepcoMaxErrorHour": 9,
+      "maeGapMw": 578.6,
+      "wapeGapPct": 1.58,
       "verdict": "tepco_better",
       "modelWins": 6,
-      "tepcoWins": 15,
+      "tepcoWins": 17,
       "ties": 0,
       "modelAdvantageHours": 6,
-      "tepcoAdvantageHours": 15,
+      "tepcoAdvantageHours": 17,
       "equalHours": 0,
-      "modelAdvantageRate": 0.286
+      "modelAdvantageRate": 0.261
     },
     "peak": {
       "actual": {
-        "hour": 17,
-        "actualMw": 41490.0
+        "hour": 9,
+        "actualMw": 42370.0
       },
       "model": {
-        "hour": 9,
-        "forecastMw": 41193.6,
-        "errorAtActualPeakMw": -650.8,
-        "timeErrorHours": -8
+        "hour": 16,
+        "forecastMw": 40942.5,
+        "errorAtActualPeakMw": -1970.4,
+        "timeErrorHours": 7
       },
       "tepco": {
         "hour": 17,
-        "forecastMw": 41600.0,
-        "errorAtActualPeakMw": 110.0,
-        "timeErrorHours": 0
+        "forecastMw": 41700.0,
+        "errorAtActualPeakMw": -820.0,
+        "timeErrorHours": 8
       }
     },
     "timeBands": [
@@ -59,99 +59,99 @@
         "code": "overnight",
         "label": "00-05",
         "hours": 6,
-        "modelMaeMw": 480.2,
-        "tepcoMaeMw": 111.7,
-        "modelBiasMw": -480.2,
+        "modelMaeMw": 342.6,
+        "tepcoMaeMw": 165.0,
+        "modelBiasMw": -6.0,
         "verdict": "tepco_better"
       },
       {
         "code": "morning_ramp",
         "label": "06-10",
         "hours": 5,
-        "modelMaeMw": 730.5,
-        "tepcoMaeMw": 388.0,
-        "modelBiasMw": 362.9,
+        "modelMaeMw": 1357.4,
+        "tepcoMaeMw": 558.0,
+        "modelBiasMw": -1357.4,
         "verdict": "tepco_better"
       },
       {
         "code": "daytime",
         "label": "11-15",
         "hours": 5,
-        "modelMaeMw": 471.8,
-        "tepcoMaeMw": 556.0,
-        "modelBiasMw": -406.0,
-        "verdict": "model_better"
+        "modelMaeMw": 1054.3,
+        "tepcoMaeMw": 210.0,
+        "modelBiasMw": -1046.2,
+        "verdict": "tepco_better"
       },
       {
         "code": "late_afternoon",
         "label": "16-18",
         "hours": 3,
-        "modelMaeMw": 645.4,
-        "tepcoMaeMw": 206.7,
-        "modelBiasMw": -645.4,
+        "modelMaeMw": 971.5,
+        "tepcoMaeMw": 133.3,
+        "modelBiasMw": -971.5,
         "verdict": "tepco_better"
       },
       {
         "code": "evening",
         "label": "19-23",
-        "hours": 2,
-        "modelMaeMw": 804.7,
-        "tepcoMaeMw": 185.0,
-        "modelBiasMw": -804.7,
+        "hours": 4,
+        "modelMaeMw": 500.1,
+        "tepcoMaeMw": 122.5,
+        "modelBiasMw": -500.1,
         "verdict": "tepco_better"
       }
     ],
     "shape": {
-      "transitionHours": 20,
-      "modelDeltaMaeMw": 362.2,
-      "tepcoDeltaMaeMw": 294.5,
-      "maxActualRiseMw": 3400.0,
-      "maxActualDropMw": -1630.0,
-      "maxModelRiseMw": 4495.6,
-      "maxModelDropMw": -1778.2,
+      "transitionHours": 22,
+      "modelDeltaMaeMw": 507.2,
+      "tepcoDeltaMaeMw": 220.0,
+      "maxActualRiseMw": 3750.0,
+      "maxActualDropMw": -2240.0,
+      "maxModelRiseMw": 3910.0,
+      "maxModelDropMw": -2354.3,
       "largestDeltaMiss": {
-        "fromHour": 6,
-        "toHour": 7,
-        "actualDeltaMw": 3400.0,
-        "modelDeltaMw": 4495.6,
-        "tepcoDeltaMw": 3550.0,
-        "modelDeltaErrorMw": 1095.6,
-        "tepcoDeltaErrorMw": 150.0,
-        "modelAbsDeltaErrorMw": 1095.6,
-        "tepcoAbsDeltaErrorMw": 150.0
+        "fromHour": 12,
+        "toHour": 13,
+        "actualDeltaMw": 510.0,
+        "modelDeltaMw": 1791.2,
+        "tepcoDeltaMw": 790.0,
+        "modelDeltaErrorMw": 1281.2,
+        "tepcoDeltaErrorMw": 280.0,
+        "modelAbsDeltaErrorMw": 1281.2,
+        "tepcoAbsDeltaErrorMw": 280.0
       },
       "largeShapeBreaks": []
     },
     "topMisses": [
       {
+        "hour": 10,
+        "actualMw": 42200.0,
+        "modelForecastMw": 39577.4,
+        "tepcoForecastMw": 41520.0,
+        "modelErrorMw": -2622.6,
+        "tepcoErrorMw": -680.0,
+        "modelAbsErrorMw": 2622.6,
+        "tepcoAbsErrorMw": 680.0
+      },
+      {
+        "hour": 11,
+        "actualMw": 41620.0,
+        "modelForecastMw": 39111.2,
+        "tepcoForecastMw": 41210.0,
+        "modelErrorMw": -2508.8,
+        "tepcoErrorMw": -410.0,
+        "modelAbsErrorMw": 2508.8,
+        "tepcoAbsErrorMw": 410.0
+      },
+      {
         "hour": 9,
-        "actualMw": 40010.0,
-        "modelForecastMw": 41193.6,
-        "tepcoForecastMw": 40390.0,
-        "modelErrorMw": 1183.6,
-        "tepcoErrorMw": 380.0,
-        "modelAbsErrorMw": 1183.6,
-        "tepcoAbsErrorMw": 380.0
-      },
-      {
-        "hour": 20,
-        "actualMw": 38760.0,
-        "modelForecastMw": 37729.7,
-        "tepcoForecastMw": 38920.0,
-        "modelErrorMw": -1030.3,
-        "tepcoErrorMw": 160.0,
-        "modelAbsErrorMw": 1030.3,
-        "tepcoAbsErrorMw": 160.0
-      },
-      {
-        "hour": 0,
-        "actualMw": 28520.0,
-        "modelForecastMw": 27493.9,
-        "tepcoForecastMw": 28590.0,
-        "modelErrorMw": -1026.1,
-        "tepcoErrorMw": 70.0,
-        "modelAbsErrorMw": 1026.1,
-        "tepcoAbsErrorMw": 70.0
+        "actualMw": 42370.0,
+        "modelForecastMw": 40399.6,
+        "tepcoForecastMw": 41550.0,
+        "modelErrorMw": -1970.4,
+        "tepcoErrorMw": -820.0,
+        "modelAbsErrorMw": 1970.4,
+        "tepcoAbsErrorMw": 820.0
       }
     ],
     "insights": [
@@ -160,8 +160,26 @@
         "severity": "warning",
         "title": "TEPCO was closer overall.",
         "evidence": {
-          "maeGapMw": 288.5,
-          "wapeGapPct": 0.81
+          "maeGapMw": 578.6,
+          "wapeGapPct": 1.58
+        }
+      },
+      {
+        "code": "morning_ramp_underestimated",
+        "severity": "warning",
+        "title": "Morning demand rose faster than the model expected.",
+        "evidence": {
+          "band": "06-10",
+          "modelBiasMw": -1357.4
+        }
+      },
+      {
+        "code": "daytime_level_underestimated",
+        "severity": "warning",
+        "title": "Daytime demand level was underestimated.",
+        "evidence": {
+          "band": "11-15",
+          "modelBiasMw": -1046.2
         }
       },
       {
@@ -170,80 +188,21 @@
         "title": "Late afternoon demand stayed higher than the model expected.",
         "evidence": {
           "band": "16-18",
-          "modelBiasMw": -645.4
+          "modelBiasMw": -971.5
         }
       },
       {
-        "code": "peak_timing_miss",
+        "code": "large_single_hour_miss",
         "severity": "warning",
-        "title": "The model peak occurred at a different hour than the actual peak.",
+        "title": "One or more hours had a large model error.",
         "evidence": {
-          "timeErrorHours": -8
+          "hour": 10,
+          "modelAbsErrorMw": 2622.6
         }
       }
     ]
   },
   "reports": [
-    {
-      "date": "2026-12-02",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 22,
-        "modelMaeMw": 735.6,
-        "tepcoMaeMw": 124.5,
-        "modelWapePct": 2.32,
-        "tepcoWapePct": 0.39,
-        "modelRmseMw": 899.0,
-        "tepcoRmseMw": 170.5,
-        "modelMaxErrorMw": 1937.6,
-        "tepcoMaxErrorMw": 460.0,
-        "modelMaxErrorHour": 9,
-        "tepcoMaxErrorHour": 7,
-        "maeGapMw": 611.1,
-        "wapeGapPct": 1.93,
-        "verdict": "tepco_better",
-        "modelWins": 2,
-        "tepcoWins": 20,
-        "ties": 0,
-        "modelAdvantageHours": 2,
-        "tepcoAdvantageHours": 20,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.091
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 611.1,
-            "wapeGapPct": 1.93
-          }
-        },
-        {
-          "code": "morning_ramp_underestimated",
-          "severity": "warning",
-          "title": "Morning demand rose faster than the model expected.",
-          "evidence": {
-            "band": "06-10",
-            "modelBiasMw": -1024.1
-          }
-        },
-        {
-          "code": "afternoon_plateau_underestimated",
-          "severity": "warning",
-          "title": "Late afternoon demand stayed higher than the model expected.",
-          "evidence": {
-            "band": "16-18",
-            "modelBiasMw": -616.2
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "availability": "ok",
@@ -754,6 +713,66 @@
           "title": "The model peak occurred at a different hour than the actual peak.",
           "evidence": {
             "timeErrorHours": -8
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "availability": "ok",
+      "model": {
+        "name": "lgbm_quantile_q50_intraday_residual",
+        "family": "lgbm_quantile_q50"
+      },
+      "summary": {
+        "comparableHours": 23,
+        "modelMaeMw": 827.3,
+        "tepcoMaeMw": 248.7,
+        "modelWapePct": 2.26,
+        "tepcoWapePct": 0.68,
+        "modelRmseMw": 1126.8,
+        "tepcoRmseMw": 324.7,
+        "modelMaxErrorMw": 2622.6,
+        "tepcoMaxErrorMw": 820.0,
+        "modelMaxErrorHour": 10,
+        "tepcoMaxErrorHour": 9,
+        "maeGapMw": 578.6,
+        "wapeGapPct": 1.58,
+        "verdict": "tepco_better",
+        "modelWins": 6,
+        "tepcoWins": 17,
+        "ties": 0,
+        "modelAdvantageHours": 6,
+        "tepcoAdvantageHours": 17,
+        "equalHours": 0,
+        "modelAdvantageRate": 0.261
+      },
+      "insights": [
+        {
+          "code": "tepco_closer_overall",
+          "severity": "warning",
+          "title": "TEPCO was closer overall.",
+          "evidence": {
+            "maeGapMw": 578.6,
+            "wapeGapPct": 1.58
+          }
+        },
+        {
+          "code": "morning_ramp_underestimated",
+          "severity": "warning",
+          "title": "Morning demand rose faster than the model expected.",
+          "evidence": {
+            "band": "06-10",
+            "modelBiasMw": -1357.4
+          }
+        },
+        {
+          "code": "daytime_level_underestimated",
+          "severity": "warning",
+          "title": "Daytime demand level was underestimated.",
+          "evidence": {
+            "band": "11-15",
+            "modelBiasMw": -1046.2
           }
         }
       ]
