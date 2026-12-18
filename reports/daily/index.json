@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-18T18:24:59+09:00",
+  "generatedAt": "2026-12-19T01:23:23+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-18T18:24:59+09:00",
+    "generatedAt": "2026-12-19T01:23:23+09:00",
     "date": "2026-12-16",
     "availability": "ok",
     "model": {
@@ -203,66 +203,6 @@
     ]
   },
   "reports": [
-    {
-      "date": "2026-12-04",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 22,
-        "modelMaeMw": 411.6,
-        "tepcoMaeMw": 212.7,
-        "modelWapePct": 1.36,
-        "tepcoWapePct": 0.7,
-        "modelRmseMw": 594.3,
-        "tepcoRmseMw": 248.3,
-        "modelMaxErrorMw": 1717.5,
-        "tepcoMaxErrorMw": 460.0,
-        "modelMaxErrorHour": 9,
-        "tepcoMaxErrorHour": 5,
-        "maeGapMw": 198.9,
-        "wapeGapPct": 0.66,
-        "verdict": "tepco_better",
-        "modelWins": 8,
-        "tepcoWins": 14,
-        "ties": 0,
-        "modelAdvantageHours": 8,
-        "tepcoAdvantageHours": 14,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.364
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 198.9,
-            "wapeGapPct": 0.66
-          }
-        },
-        {
-          "code": "morning_ramp_overestimated",
-          "severity": "info",
-          "title": "Morning demand was lower than the model expected.",
-          "evidence": {
-            "band": "06-10",
-            "modelBiasMw": 527.1
-          }
-        },
-        {
-          "code": "large_single_hour_miss",
-          "severity": "warning",
-          "title": "One or more hours had a large model error.",
-          "evidence": {
-            "hour": 9,
-            "modelAbsErrorMw": 1717.5
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "availability": "ok",
