@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": "1.0.0",
+  "timezone": "Asia/Tokyo",
+  "targetDate": "2026-12-21",
+  "generatedAt": "2026-12-20T08:08:06+09:00",
+  "runType": "intraday",
+  "preserveObservedForecastHours": true,
+  "model": {
+    "name": "lgbm_quantile_q50",
+    "version": "mvp-1",
+    "nWeeks": 12,
+    "contract": "v14-r2-source-robust-day-ahead",
+    "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
+  },
+  "servingPolicyFingerprint": "ba4d14312e56659c46a87b8e9c13750b51e93334dcb59661b8d37e6f2d0647bc",
+  "peak": {
+    "forecastMw": 41586.4,
+    "at": "2026-12-21T09:00:00+09:00",
+    "interval": {
+      "p95Lower": 37888.9,
+      "p95Upper": 43897.4
+    }
+  },
+  "observationSummary": {
+    "actualHoursAtGeneration": 0,
+    "observedActualHoursAtGeneration": 0,
+    "fallbackActualHoursAtGeneration": 0,
+    "lastActualHour": null,
+    "lastObservedActualHour": null,
+    "lastFallbackActualHour": null
+  },
+  "series": [
+    {
+      "ts": "2026-12-21T00:00:00+09:00",
+      "forecastMw": 28952.0,
+      "p95LowerMw": 25677.2,
+      "p95UpperMw": 30998.8,
+      "p99LowerMw": 22402.5,
+      "p99UpperMw": 33045.6
+    },
+    {
+      "ts": "2026-12-21T01:00:00+09:00",
+      "forecastMw": 27889.7,
+      "p95LowerMw": 24585.7,
+      "p95UpperMw": 29954.7,
+      "p99LowerMw": 21281.7,
+      "p99UpperMw": 32019.7
+    },
+    {
+      "ts": "2026-12-21T02:00:00+09:00",
+      "forecastMw": 27436.4,
+      "p95LowerMw": 24245.3,
+      "p95UpperMw": 29659.0,
+      "p99LowerMw": 21054.2,
+      "p99UpperMw": 31881.6
+    },
+    {
+      "ts": "2026-12-21T03:00:00+09:00",
+      "forecastMw": 27646.7,
+      "p95LowerMw": 24284.1,
+      "p95UpperMw": 29849.7,
+      "p99LowerMw": 20921.5,
+      "p99UpperMw": 32052.7
+    },
+    {
+      "ts": "2026-12-21T04:00:00+09:00",
+      "forecastMw": 28005.5,
+      "p95LowerMw": 25511.1,
+      "p95UpperMw": 30305.6,
+      "p99LowerMw": 23016.7,
+      "p99UpperMw": 32605.7
+    },
+    {
+      "ts": "2026-12-21T05:00:00+09:00",
+      "forecastMw": 29320.0,
+      "p95LowerMw": 25913.9,
+      "p95UpperMw": 31448.9,
+      "p99LowerMw": 22507.8,
+      "p99UpperMw": 33577.8
+    },
+    {
+      "ts": "2026-12-21T06:00:00+09:00",
+      "forecastMw": 33458.8,
+      "p95LowerMw": 30814.6,
+      "p95UpperMw": 35111.4,
+      "p99LowerMw": 28170.4,
+      "p99UpperMw": 36764.0
+    },
+    {
+      "ts": "2026-12-21T07:00:00+09:00",
+      "forecastMw": 37336.1,
+      "p95LowerMw": 34691.9,
+      "p95UpperMw": 38988.7,
+      "p99LowerMw": 32047.7,
+      "p99UpperMw": 40641.3
+    },
+    {
+      "ts": "2026-12-21T08:00:00+09:00",
+      "forecastMw": 39258.6,
+      "p95LowerMw": 36588.0,
+      "p95UpperMw": 40927.7,
+      "p99LowerMw": 33917.4,
+      "p99UpperMw": 42596.8
+    },
+    {
+      "ts": "2026-12-21T09:00:00+09:00",
+      "forecastMw": 41586.4,
+      "p95LowerMw": 37888.9,
+      "p95UpperMw": 43897.4,
+      "p99LowerMw": 34191.4,
+      "p99UpperMw": 46208.4
+    },
+    {
+      "ts": "2026-12-21T10:00:00+09:00",
+      "forecastMw": 41530.3,
+      "p95LowerMw": 37780.3,
+      "p95UpperMw": 44136.8,
+      "p99LowerMw": 34030.3,
+      "p99UpperMw": 46743.3
+    },
+    {
+      "ts": "2026-12-21T11:00:00+09:00",
+      "forecastMw": 40315.3,
+      "p95LowerMw": 36565.3,
+      "p95UpperMw": 43063.3,
+      "p99LowerMw": 32815.3,
+      "p99UpperMw": 45811.3
+    },
+    {
+      "ts": "2026-12-21T12:00:00+09:00",
+      "forecastMw": 39657.5,
+      "p95LowerMw": 35907.5,
+      "p95UpperMw": 42609.4,
+      "p99LowerMw": 32157.5,
+      "p99UpperMw": 45561.3
+    },
+    {
+      "ts": "2026-12-21T13:00:00+09:00",
+      "forecastMw": 40961.7,
+      "p95LowerMw": 37211.7,
+      "p95UpperMw": 44711.7,
+      "p99LowerMw": 33461.7,
+      "p99UpperMw": 48461.7
+    },
+    {
+      "ts": "2026-12-21T14:00:00+09:00",
+      "forecastMw": 41396.2,
+      "p95LowerMw": 37646.2,
+      "p95UpperMw": 45146.2,
+      "p99LowerMw": 33896.2,
+      "p99UpperMw": 48896.2
+    },
+    {
+      "ts": "2026-12-21T15:00:00+09:00",
+      "forecastMw": 41066.3,
+      "p95LowerMw": 37316.3,
+      "p95UpperMw": 44266.4,
+      "p99LowerMw": 33566.3,
+      "p99UpperMw": 47466.5
+    },
+    {
+      "ts": "2026-12-21T16:00:00+09:00",
+      "forecastMw": 41283.9,
+      "p95LowerMw": 37533.9,
+      "p95UpperMw": 45033.9,
+      "p99LowerMw": 33783.9,
+      "p99UpperMw": 48783.9
+    },
+    {
+      "ts": "2026-12-21T17:00:00+09:00",
+      "forecastMw": 41486.0,
+      "p95LowerMw": 37736.0,
+      "p95UpperMw": 44839.1,
+      "p99LowerMw": 33986.0,
+      "p99UpperMw": 48192.2
+    },
+    {
+      "ts": "2026-12-21T18:00:00+09:00",
+      "forecastMw": 40689.3,
+      "p95LowerMw": 36939.3,
+      "p95UpperMw": 44275.6,
+      "p99LowerMw": 33189.3,
+      "p99UpperMw": 47861.8
+    },
+    {
+      "ts": "2026-12-21T19:00:00+09:00",
+      "forecastMw": 39843.9,
+      "p95LowerMw": 36093.9,
+      "p95UpperMw": 43593.9,
+      "p99LowerMw": 32343.9,
+      "p99UpperMw": 47343.9
+    },
+    {
+      "ts": "2026-12-21T20:00:00+09:00",
+      "forecastMw": 39498.2,
+      "p95LowerMw": 35748.2,
+      "p95UpperMw": 42206.0,
+      "p99LowerMw": 31998.2,
+      "p99UpperMw": 44913.8
+    },
+    {
+      "ts": "2026-12-21T21:00:00+09:00",
+      "forecastMw": 37519.2,
+      "p95LowerMw": 34813.6,
+      "p95UpperMw": 39210.2,
+      "p99LowerMw": 32108.0,
+      "p99UpperMw": 40901.2
+    },
+    {
+      "ts": "2026-12-21T22:00:00+09:00",
+      "forecastMw": 34839.0,
+      "p95LowerMw": 32194.8,
+      "p95UpperMw": 36491.6,
+      "p99LowerMw": 29550.6,
+      "p99UpperMw": 38144.2
+    },
+    {
+      "ts": "2026-12-21T23:00:00+09:00",
+      "forecastMw": 32637.1,
+      "p95LowerMw": 29992.9,
+      "p95UpperMw": 34289.7,
+      "p99LowerMw": 27348.7,
+      "p99UpperMw": 35942.3
+    }
+  ],
+  "intervalCalibration": {
+    "schemaVersion": "2.0.0",
+    "availability": "insufficient_history",
+    "method": "lead_aware_conformal_target_width",
+    "source": "finalized_actual_vs_issued_forecast",
+    "issuedAt": "2026-12-20T08:08:06+09:00",
+    "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3",
+    "servingPolicyFingerprint": "ba4d14312e56659c46a87b8e9c13750b51e93334dcb59661b8d37e6f2d0647bc",
+    "floorsMwByTimeBand": {},
+    "servedTarget": {
+      "availability": "insufficient_history",
+      "application": "replace_symmetric_p95_half_width",
+      "targetWidthsMwByHour": {},
+      "detailsByHour": {
+        "0": {
+          "leadBand": "8_24h",
+          "timeBand": "overnight",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "1": {
+          "leadBand": "8_24h",
+          "timeBand": "overnight",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "2": {
+          "leadBand": "8_24h",
+          "timeBand": "overnight",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "3": {
+          "leadBand": "8_24h",
+          "timeBand": "overnight",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "4": {
+          "leadBand": "8_24h",
+          "timeBand": "overnight",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "5": {
+          "leadBand": "8_24h",
+          "timeBand": "overnight",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "6": {
+          "leadBand": "8_24h",
+          "timeBand": "morning",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "7": {
+          "leadBand": "8_24h",
+          "timeBand": "morning",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "8": {
+          "leadBand": "8_24h",
+          "timeBand": "morning",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "9": {
+          "leadBand": "24_48h",
+          "timeBand": "morning",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "10": {
+          "leadBand": "24_48h",
+          "timeBand": "morning",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "11": {
+          "leadBand": "24_48h",
+          "timeBand": "daytime",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "12": {
+          "leadBand": "24_48h",
+          "timeBand": "daytime",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "13": {
+          "leadBand": "24_48h",
+          "timeBand": "daytime",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "14": {
+          "leadBand": "24_48h",
+          "timeBand": "daytime",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "15": {
+          "leadBand": "24_48h",
+          "timeBand": "daytime",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "16": {
+          "leadBand": "24_48h",
+          "timeBand": "late_afternoon",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "17": {
+          "leadBand": "24_48h",
+          "timeBand": "late_afternoon",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "18": {
+          "leadBand": "24_48h",
+          "timeBand": "late_afternoon",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "19": {
+          "leadBand": "24_48h",
+          "timeBand": "evening",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "20": {
+          "leadBand": "24_48h",
+          "timeBand": "evening",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "21": {
+          "leadBand": "24_48h",
+          "timeBand": "evening",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "22": {
+          "leadBand": "24_48h",
+          "timeBand": "evening",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        },
+        "23": {
+          "leadBand": "24_48h",
+          "timeBand": "evening",
+          "groups": {
+            "same_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            },
+            "all_regime": {
+              "samples": 0,
+              "days": 0,
+              "quantileMw": null
+            }
+          },
+          "application": "native_fallback"
+        }
+      }
+    },
+    "targetCoveragePct": 95.0,
+    "minimumSamples": 24,
+    "minimumHistoryDays": 4,
+    "historyCutoffExclusive": "2026-12-19",
+    "excludedSnapshots": {
+      "artifact": 0,
+      "policy": 0,
+      "timestamp": 0,
+      "incomplete_actual": 0
+    },
+    "selectedSamples": 0,
+    "preservedObservedHours": []
+  },
+  "forecastBuild": {
+    "stageSummary": {
+      "raw_lgbm": {
+        "hours": 24,
+        "peak": {
+          "forecastMw": 41903.8,
+          "at": "2026-12-21T10:00:00+09:00",
+          "interval": {
+            "p95Lower": 38567.5,
+            "p95Upper": 43989.0
+          }
+        }
+      },
+      "same_regime_level_calibrated": {
+        "hours": 24,
+        "peak": {
+          "forecastMw": 41903.8,
+          "at": "2026-12-21T10:00:00+09:00",
+          "interval": {
+            "p95Lower": 38567.5,
+            "p95Upper": 43989.0
+          }
+        }
+      },
+      "analog_adjusted": {
+        "hours": 24,
+        "peak": {
+          "forecastMw": 41903.8,
+          "at": "2026-12-21T10:00:00+09:00",
+          "interval": {
+            "p95Lower": 38567.5,
+            "p95Upper": 43989.0
+          }
+        }
+      },
+      "post_holiday_guarded": {
+        "hours": 24,
+        "peak": {
+          "forecastMw": 41586.4,
+          "at": "2026-12-21T09:00:00+09:00",
+          "interval": {
+            "p95Lower": 38628.4,
+            "p95Upper": 43435.2
+          }
+        }
+      },
+      "midday_guarded": {
+        "hours": 24,
+        "peak": {
+          "forecastMw": 41586.4,
+          "at": "2026-12-21T09:00:00+09:00",
+          "interval": {
+            "p95Lower": 38628.4,
+            "p95Upper": 43435.2
+          }
+        }
+      },
+      "localized_shape_guarded": {
+        "hours": 24,
+        "peak": {
+          "forecastMw": 41586.4,
+          "at": "2026-12-21T09:00:00+09:00",
+          "interval": {
+            "p95Lower": 38628.4,
+            "p95Upper": 43435.2
+          }
+        }
+      },
+      "pre_calibration": {
+        "hours": 24,
+        "peak": {
+          "forecastMw": 41586.4,
+          "at": "2026-12-21T09:00:00+09:00",
+          "interval": {
+            "p95Lower": 38628.4,
+            "p95Upper": 43435.2
+          }
+        }
+      }
+    },
+    "series": [
+      {
+        "hour": 0,
+        "ts": "2026-12-21T00:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 28952.0,
+          "same_regime_level_calibrated": 28952.0,
+          "analog_adjusted": 28952.0,
+          "post_holiday_guarded": 28952.0,
+          "midday_guarded": 28952.0,
+          "localized_shape_guarded": 28952.0,
+          "pre_calibration": 28952.0
+        }
+      },
+      {
+        "hour": 1,
+        "ts": "2026-12-21T01:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 27889.7,
+          "same_regime_level_calibrated": 27889.7,
+          "analog_adjusted": 27889.7,
+          "post_holiday_guarded": 27889.7,
+          "midday_guarded": 27889.7,
+          "localized_shape_guarded": 27889.7,
+          "pre_calibration": 27889.7
+        }
+      },
+      {
+        "hour": 2,
+        "ts": "2026-12-21T02:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 27436.4,
+          "same_regime_level_calibrated": 27436.4,
+          "analog_adjusted": 27436.4,
+          "post_holiday_guarded": 27436.4,
+          "midday_guarded": 27436.4,
+          "localized_shape_guarded": 27436.4,
+          "pre_calibration": 27436.4
+        }
+      },
+      {
+        "hour": 3,
+        "ts": "2026-12-21T03:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 27646.7,
+          "same_regime_level_calibrated": 27646.7,
+          "analog_adjusted": 27646.7,
+          "post_holiday_guarded": 27646.7,
+          "midday_guarded": 27646.7,
+          "localized_shape_guarded": 27646.7,
+          "pre_calibration": 27646.7
+        }
+      },
+      {
+        "hour": 4,
+        "ts": "2026-12-21T04:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 28005.5,
+          "same_regime_level_calibrated": 28005.5,
+          "analog_adjusted": 28005.5,
+          "post_holiday_guarded": 28005.5,
+          "midday_guarded": 28005.5,
+          "localized_shape_guarded": 28005.5,
+          "pre_calibration": 28005.5
+        }
+      },
+      {
+        "hour": 5,
+        "ts": "2026-12-21T05:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 29320.0,
+          "same_regime_level_calibrated": 29320.0,
+          "analog_adjusted": 29320.0,
+          "post_holiday_guarded": 29320.0,
+          "midday_guarded": 29320.0,
+          "localized_shape_guarded": 29320.0,
+          "pre_calibration": 29320.0
+        }
+      },
+      {
+        "hour": 6,
+        "ts": "2026-12-21T06:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 33458.8,
+          "same_regime_level_calibrated": 33458.8,
+          "analog_adjusted": 33458.8,
+          "post_holiday_guarded": 33458.8,
+          "midday_guarded": 33458.8,
+          "localized_shape_guarded": 33458.8,
+          "pre_calibration": 33458.8
+        }
+      },
+      {
+        "hour": 7,
+        "ts": "2026-12-21T07:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 37336.1,
+          "same_regime_level_calibrated": 37336.1,
+          "analog_adjusted": 37336.1,
+          "post_holiday_guarded": 37336.1,
+          "midday_guarded": 37336.1,
+          "localized_shape_guarded": 37336.1,
+          "pre_calibration": 37336.1
+        }
+      },
+      {
+        "hour": 8,
+        "ts": "2026-12-21T08:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 40158.6,
+          "same_regime_level_calibrated": 40158.6,
+          "analog_adjusted": 40158.6,
+          "post_holiday_guarded": 39258.6,
+          "midday_guarded": 39258.6,
+          "localized_shape_guarded": 39258.6,
+          "pre_calibration": 39258.6
+        }
+      },
+      {
+        "hour": 9,
+        "ts": "2026-12-21T09:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 41816.1,
+          "same_regime_level_calibrated": 41816.1,
+          "analog_adjusted": 41816.1,
+          "post_holiday_guarded": 41586.4,
+          "midday_guarded": 41586.4,
+          "localized_shape_guarded": 41586.4,
+          "pre_calibration": 41586.4
+        }
+      },
+      {
+        "hour": 10,
+        "ts": "2026-12-21T10:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 41903.8,
+          "same_regime_level_calibrated": 41903.8,
+          "analog_adjusted": 41903.8,
+          "post_holiday_guarded": 41530.3,
+          "midday_guarded": 41530.3,
+          "localized_shape_guarded": 41530.3,
+          "pre_calibration": 41530.3
+        }
+      },
+      {
+        "hour": 11,
+        "ts": "2026-12-21T11:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 40850.9,
+          "same_regime_level_calibrated": 40850.9,
+          "analog_adjusted": 40850.9,
+          "post_holiday_guarded": 40315.3,
+          "midday_guarded": 40315.3,
+          "localized_shape_guarded": 40315.3,
+          "pre_calibration": 40315.3
+        }
+      },
+      {
+        "hour": 12,
+        "ts": "2026-12-21T12:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 40557.5,
+          "same_regime_level_calibrated": 40557.5,
+          "analog_adjusted": 40557.5,
+          "post_holiday_guarded": 40557.5,
+          "midday_guarded": 39657.5,
+          "localized_shape_guarded": 39657.5,
+          "pre_calibration": 39657.5
+        }
+      },
+      {
+        "hour": 13,
+        "ts": "2026-12-21T13:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 40961.7,
+          "same_regime_level_calibrated": 40961.7,
+          "analog_adjusted": 40961.7,
+          "post_holiday_guarded": 40961.7,
+          "midday_guarded": 40961.7,
+          "localized_shape_guarded": 40961.7,
+          "pre_calibration": 40961.7
+        }
+      },
+      {
+        "hour": 14,
+        "ts": "2026-12-21T14:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 41396.2,
+          "same_regime_level_calibrated": 41396.2,
+          "analog_adjusted": 41396.2,
+          "post_holiday_guarded": 41396.2,
+          "midday_guarded": 41396.2,
+          "localized_shape_guarded": 41396.2,
+          "pre_calibration": 41396.2
+        }
+      },
+      {
+        "hour": 15,
+        "ts": "2026-12-21T15:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 41066.3,
+          "same_regime_level_calibrated": 41066.3,
+          "analog_adjusted": 41066.3,
+          "post_holiday_guarded": 41066.3,
+          "midday_guarded": 41066.3,
+          "localized_shape_guarded": 41066.3,
+          "pre_calibration": 41066.3
+        }
+      },
+      {
+        "hour": 16,
+        "ts": "2026-12-21T16:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 41283.9,
+          "same_regime_level_calibrated": 41283.9,
+          "analog_adjusted": 41283.9,
+          "post_holiday_guarded": 41283.9,
+          "midday_guarded": 41283.9,
+          "localized_shape_guarded": 41283.9,
+          "pre_calibration": 41283.9
+        }
+      },
+      {
+        "hour": 17,
+        "ts": "2026-12-21T17:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 41486.0,
+          "same_regime_level_calibrated": 41486.0,
+          "analog_adjusted": 41486.0,
+          "post_holiday_guarded": 41486.0,
+          "midday_guarded": 41486.0,
+          "localized_shape_guarded": 41486.0,
+          "pre_calibration": 41486.0
+        }
+      },
+      {
+        "hour": 18,
+        "ts": "2026-12-21T18:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 40689.3,
+          "same_regime_level_calibrated": 40689.3,
+          "analog_adjusted": 40689.3,
+          "post_holiday_guarded": 40689.3,
+          "midday_guarded": 40689.3,
+          "localized_shape_guarded": 40689.3,
+          "pre_calibration": 40689.3
+        }
+      },
+      {
+        "hour": 19,
+        "ts": "2026-12-21T19:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 39843.9,
+          "same_regime_level_calibrated": 39843.9,
+          "analog_adjusted": 39843.9,
+          "post_holiday_guarded": 39843.9,
+          "midday_guarded": 39843.9,
+          "localized_shape_guarded": 39843.9,
+          "pre_calibration": 39843.9
+        }
+      },
+      {
+        "hour": 20,
+        "ts": "2026-12-21T20:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 39498.2,
+          "same_regime_level_calibrated": 39498.2,
+          "analog_adjusted": 39498.2,
+          "post_holiday_guarded": 39498.2,
+          "midday_guarded": 39498.2,
+          "localized_shape_guarded": 39498.2,
+          "pre_calibration": 39498.2
+        }
+      },
+      {
+        "hour": 21,
+        "ts": "2026-12-21T21:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 37519.2,
+          "same_regime_level_calibrated": 37519.2,
+          "analog_adjusted": 37519.2,
+          "post_holiday_guarded": 37519.2,
+          "midday_guarded": 37519.2,
+          "localized_shape_guarded": 37519.2,
+          "pre_calibration": 37519.2
+        }
+      },
+      {
+        "hour": 22,
+        "ts": "2026-12-21T22:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 34839.0,
+          "same_regime_level_calibrated": 34839.0,
+          "analog_adjusted": 34839.0,
+          "post_holiday_guarded": 34839.0,
+          "midday_guarded": 34839.0,
+          "localized_shape_guarded": 34839.0,
+          "pre_calibration": 34839.0
+        }
+      },
+      {
+        "hour": 23,
+        "ts": "2026-12-21T23:00:00+09:00",
+        "forecastMwByStage": {
+          "raw_lgbm": 32637.1,
+          "same_regime_level_calibrated": 32637.1,
+          "analog_adjusted": 32637.1,
+          "post_holiday_guarded": 32637.1,
+          "midday_guarded": 32637.1,
+          "localized_shape_guarded": 32637.1,
+          "pre_calibration": 32637.1
+        }
+      }
+    ],
+    "metadata": {
+      "sameRegimeDayLevelCalibration": {
+        "applied": false,
+        "adjustmentMw": 0.0,
+        "historyDates": [],
+        "stateStatus": "stale_state",
+        "latestResidualDate": "2026-10-08",
+        "stateLagDays": 73,
+        "expectedHistoryDates": [],
+        "rejectedOriginEntries": 0
+      }
+    }
+  }
+}
