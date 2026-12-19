@@ -11,11 +11,11 @@
   },
   "servingPolicyFingerprint": "ba4d14312e56659c46a87b8e9c13750b51e93334dcb59661b8d37e6f2d0647bc",
   "peak": {
-    "forecastMw": 33182.4,
+    "forecastMw": 33122.2,
     "at": "2026-12-19T19:00:00+09:00",
     "interval": {
-      "p95Lower": 30538.2,
-      "p95Upper": 34835.0
+      "p95Lower": 30478.0,
+      "p95Upper": 34774.8
     }
   },
   "series": [
@@ -157,59 +157,59 @@
     },
     {
       "ts": "2026-12-19T17:00:00+09:00",
-      "forecastMw": 32335.9,
-      "p95LowerMw": 29309.4,
-      "p95UpperMw": 34227.4,
-      "p99LowerMw": 26282.9,
-      "p99UpperMw": 36118.9
+      "forecastMw": 32239.1,
+      "p95LowerMw": 29211.8,
+      "p95UpperMw": 34131.2,
+      "p99LowerMw": 26184.5,
+      "p99UpperMw": 36023.3
     },
     {
       "ts": "2026-12-19T18:00:00+09:00",
-      "forecastMw": 32921.3,
-      "p95LowerMw": 29256.2,
-      "p95UpperMw": 35644.1,
-      "p99LowerMw": 25591.1,
-      "p99UpperMw": 38366.8
+      "forecastMw": 32908.2,
+      "p95LowerMw": 29158.2,
+      "p95UpperMw": 35455.7,
+      "p99LowerMw": 25408.2,
+      "p99UpperMw": 38003.2
     },
     {
       "ts": "2026-12-19T19:00:00+09:00",
-      "forecastMw": 33182.4,
-      "p95LowerMw": 30538.2,
-      "p95UpperMw": 34835.0,
-      "p99LowerMw": 27894.0,
-      "p99UpperMw": 36487.6
+      "forecastMw": 33122.2,
+      "p95LowerMw": 30478.0,
+      "p95UpperMw": 34774.8,
+      "p99LowerMw": 27833.8,
+      "p99UpperMw": 36427.4
     },
     {
       "ts": "2026-12-19T20:00:00+09:00",
-      "forecastMw": 31874.7,
-      "p95LowerMw": 29230.5,
-      "p95UpperMw": 33527.3,
-      "p99LowerMw": 26586.3,
-      "p99UpperMw": 35179.9
+      "forecastMw": 31813.7,
+      "p95LowerMw": 29169.5,
+      "p95UpperMw": 33466.3,
+      "p99LowerMw": 26525.3,
+      "p99UpperMw": 35118.9
     },
     {
       "ts": "2026-12-19T21:00:00+09:00",
-      "forecastMw": 30358.5,
-      "p95LowerMw": 27714.3,
-      "p95UpperMw": 32011.1,
-      "p99LowerMw": 25070.1,
-      "p99UpperMw": 33663.7
+      "forecastMw": 30284.0,
+      "p95LowerMw": 27639.8,
+      "p95UpperMw": 31936.6,
+      "p99LowerMw": 24995.6,
+      "p99UpperMw": 33589.2
     },
     {
       "ts": "2026-12-19T22:00:00+09:00",
-      "forecastMw": 29385.2,
-      "p95LowerMw": 26933.0,
-      "p95UpperMw": 30917.8,
-      "p99LowerMw": 24480.8,
-      "p99UpperMw": 32450.4
+      "forecastMw": 29319.0,
+      "p95LowerMw": 26866.8,
+      "p95UpperMw": 30851.6,
+      "p99LowerMw": 24414.6,
+      "p99UpperMw": 32384.2
     },
     {
       "ts": "2026-12-19T23:00:00+09:00",
-      "forecastMw": 27547.0,
-      "p95LowerMw": 25817.6,
-      "p95UpperMw": 28693.1,
-      "p99LowerMw": 24088.2,
-      "p99UpperMw": 29839.2
+      "forecastMw": 27486.1,
+      "p95LowerMw": 25756.7,
+      "p95UpperMw": 28632.2,
+      "p99LowerMw": 24027.3,
+      "p99UpperMw": 29778.3
     }
   ],
   "intervalCalibration": {
@@ -217,7 +217,7 @@
     "availability": "insufficient_history",
     "method": "lead_aware_conformal_target_width",
     "source": "finalized_actual_vs_issued_forecast",
-    "issuedAt": "2026-12-19T17:07:29+09:00",
+    "issuedAt": "2026-12-19T18:03:16+09:00",
     "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3",
     "servingPolicyFingerprint": "ba4d14312e56659c46a87b8e9c13750b51e93334dcb59661b8d37e6f2d0647bc",
     "floorsMwByTimeBand": {},
@@ -533,7 +533,7 @@
           "application": "native_fallback"
         },
         "18": {
-          "leadBand": "0_2h",
+          "leadBand": null,
           "timeBand": "late_afternoon",
           "groups": {
             "same_regime": {
@@ -567,7 +567,7 @@
           "application": "native_fallback"
         },
         "20": {
-          "leadBand": "2_4h",
+          "leadBand": "0_2h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
@@ -601,7 +601,7 @@
           "application": "native_fallback"
         },
         "22": {
-          "leadBand": "4_8h",
+          "leadBand": "2_4h",
           "timeBand": "evening",
           "groups": {
             "same_regime": {
