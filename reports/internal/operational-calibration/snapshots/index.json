@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-20T17:25:40+09:00",
+  "generatedAt": "2026-12-20T18:15:19+09:00",
   "retentionDays": 14,
   "maxPerDay": 24,
   "dates": [
@@ -634,27 +634,28 @@
     {
       "date": "2026-12-20",
       "path": "reports/internal/operational-calibration/snapshots/2026-12-20/index.json",
-      "snapshotCount": 7,
+      "snapshotCount": 8,
       "latest": {
         "date": "2026-12-20",
-        "generatedAt": "2026-12-20T17:25:40+09:00",
-        "path": "reports/internal/operational-calibration/snapshots/2026-12-20/2026-12-20T17-25-40-09-00.json",
+        "generatedAt": "2026-12-20T18:15:19+09:00",
+        "path": "reports/internal/operational-calibration/snapshots/2026-12-20/2026-12-20T18-15-19-09-00.json",
         "model": "lgbm_quantile_q50",
         "applied": true,
-        "observedHours": 8,
+        "observedHours": 18,
         "fallbackActualHours": 0,
-        "lastObservedHour": 7,
-        "baseAdjustmentMw": 108.3,
+        "lastObservedHour": 17,
+        "baseAdjustmentMw": 1200.0,
         "appliedDayBiasMw": 0.0,
         "appliedRegimeReason": [
-          "intraday_observed_residual"
+          "intraday_observed_residual",
+          "non_business_evening_positive_residual_damping"
         ],
         "sourceConfidence": {
           "level": "observed",
-          "actualHours": 8,
-          "usableObservedHours": 8,
+          "actualHours": 18,
+          "usableObservedHours": 18,
           "fallbackIgnoredHours": 0,
-          "missingHours": 16
+          "missingHours": 6
         },
         "businessTypeTransitionPriorApplied": false,
         "businessTypeTransitionApplied": false,
@@ -673,9 +674,9 @@
         "eveningDeclineContinuityGuardApplied": false,
         "eveningDeclineContinuityMaxReductionMw": 0.0,
         "negResidualRecoveryDampingApplied": false,
-        "residualCarryoverHours": 16,
+        "residualCarryoverHours": 6,
         "changedForecastHours": 24,
-        "maxAbsCalibrationDeltaMw": 108.3
+        "maxAbsCalibrationDeltaMw": 3187.9
       }
     }
   ]
