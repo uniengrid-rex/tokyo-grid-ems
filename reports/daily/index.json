@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-21T19:23:30+09:00",
+  "generatedAt": "2026-12-22T04:52:22+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-21T19:23:30+09:00",
+    "generatedAt": "2026-12-22T04:52:22+09:00",
     "date": "2026-12-19",
     "availability": "ok",
     "model": {
@@ -185,66 +185,6 @@
     ]
   },
   "reports": [
-    {
-      "date": "2026-12-07",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 21,
-        "modelMaeMw": 759.6,
-        "tepcoMaeMw": 185.2,
-        "modelWapePct": 2.43,
-        "tepcoWapePct": 0.59,
-        "modelRmseMw": 962.5,
-        "tepcoRmseMw": 229.3,
-        "modelMaxErrorMw": 1895.1,
-        "tepcoMaxErrorMw": 620.0,
-        "modelMaxErrorHour": 10,
-        "tepcoMaxErrorHour": 8,
-        "maeGapMw": 574.4,
-        "wapeGapPct": 1.84,
-        "verdict": "tepco_better",
-        "modelWins": 3,
-        "tepcoWins": 18,
-        "ties": 0,
-        "modelAdvantageHours": 3,
-        "tepcoAdvantageHours": 18,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.143
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 574.4,
-            "wapeGapPct": 1.84
-          }
-        },
-        {
-          "code": "morning_ramp_underestimated",
-          "severity": "warning",
-          "title": "Morning demand rose faster than the model expected.",
-          "evidence": {
-            "band": "06-10",
-            "modelBiasMw": -791.2
-          }
-        },
-        {
-          "code": "daytime_level_underestimated",
-          "severity": "warning",
-          "title": "Daytime demand level was underestimated.",
-          "evidence": {
-            "band": "11-15",
-            "modelBiasMw": -1233.9
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-08",
       "availability": "ok",
