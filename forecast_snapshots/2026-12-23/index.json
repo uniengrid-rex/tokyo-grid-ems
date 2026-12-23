@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-23T10:27:29+09:00",
+  "generatedAt": "2026-12-23T16:24:16+09:00",
   "targetDate": "2026-12-23",
   "snapshots": [
     {
@@ -315,6 +315,30 @@
       "observedActualHoursAtGeneration": 10,
       "fallbackActualHoursAtGeneration": 0,
       "lastObservedActualHour": 9
+    },
+    {
+      "targetDate": "2026-12-23",
+      "generatedAt": "2026-12-23T16:24:16+09:00",
+      "runType": "intraday",
+      "path": "forecast_snapshots/2026-12-23/2026-12-23T16-24-16-09-00.json",
+      "model": {
+        "name": "lgbm_quantile_q50_intraday_residual",
+        "version": "mvp-1",
+        "nWeeks": 12,
+        "contract": "v14-r2-source-robust-day-ahead",
+        "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
+      },
+      "peak": {
+        "forecastMw": 42581.6,
+        "at": "2026-12-23T09:00:00+09:00",
+        "interval": {
+          "p95Lower": 38831.6,
+          "p95Upper": 46331.6
+        }
+      },
+      "observedActualHoursAtGeneration": 16,
+      "fallbackActualHoursAtGeneration": 0,
+      "lastObservedActualHour": 15
     }
   ]
 }
