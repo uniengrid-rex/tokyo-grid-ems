@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-26T18:42:49+09:00",
+  "generatedAt": "2026-12-27T01:30:32+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-26T18:42:49+09:00",
+    "generatedAt": "2026-12-27T01:30:32+09:00",
     "date": "2026-12-19",
     "availability": "ok",
     "model": {
@@ -185,48 +185,6 @@
     ]
   },
   "reports": [
-    {
-      "date": "2026-12-12",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 20,
-        "modelMaeMw": 362.5,
-        "tepcoMaeMw": 277.0,
-        "modelWapePct": 1.25,
-        "tepcoWapePct": 0.95,
-        "modelRmseMw": 404.2,
-        "tepcoRmseMw": 439.4,
-        "modelMaxErrorMw": 859.5,
-        "tepcoMaxErrorMw": 1520.0,
-        "modelMaxErrorHour": 8,
-        "tepcoMaxErrorHour": 10,
-        "maeGapMw": 85.5,
-        "wapeGapPct": 0.3,
-        "verdict": "tepco_better",
-        "modelWins": 8,
-        "tepcoWins": 12,
-        "ties": 0,
-        "modelAdvantageHours": 8,
-        "tepcoAdvantageHours": 12,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.4
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 85.5,
-            "wapeGapPct": 0.3
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-13",
       "availability": "ok",
