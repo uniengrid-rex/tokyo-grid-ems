@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-27T01:30:32+09:00",
+  "generatedAt": "2026-12-27T04:08:06+09:00",
   "availability": "ok",
   "methodology": {
     "type": "matched_capture_lead_time_evaluation",
@@ -34,15 +34,15 @@
     ]
   },
   "coverage": {
-    "matchedRows": 5862,
-    "dates": 109,
+    "matchedRows": 5864,
+    "dates": 110,
     "retentionDays": 120
   },
   "windows": {
     "28d": {
       "period": {
-        "start": "2026-11-29",
-        "end": "2026-12-26",
+        "start": "2026-11-30",
+        "end": "2026-12-27",
         "days": 28,
         "requestedDays": 28
       },
@@ -50,149 +50,149 @@
         "0_2h": {
           "dates": 28,
           "model": {
-            "hours": 216,
-            "maeMw": 998.7,
-            "wapePct": 3.006,
-            "rmseMw": 1507.9,
+            "hours": 210,
+            "maeMw": 1002.7,
+            "wapePct": 3.005,
+            "rmseMw": 1518.0,
             "maxErrorMw": 8560.0
           },
           "tepco": {
-            "hours": 216,
-            "maeMw": 385.6,
-            "wapePct": 1.16,
-            "rmseMw": 574.6,
+            "hours": 210,
+            "maeMw": 384.9,
+            "wapePct": 1.153,
+            "rmseMw": 578.0,
             "maxErrorMw": 2760.0
           },
-          "maeRatio": 2.59,
-          "wapeRatio": 2.591,
-          "rmseRatio": 2.624,
+          "maeRatio": 2.605,
+          "wapeRatio": 2.606,
+          "rmseRatio": 2.626,
           "maxErrorRatio": 3.101,
           "pairedDifference": {
             "dates": 28,
-            "meanModelMinusTepcoAbsErrorMw": 590.6,
+            "meanModelMinusTepcoAbsErrorMw": 601.8,
             "confidenceLevel": 0.95,
-            "lowerMw": 408.4,
-            "upperMw": 820.0,
-            "maeRatioLower": 2.155,
-            "maeRatioUpper": 3.192,
+            "lowerMw": 401.8,
+            "upperMw": 824.3,
+            "maeRatioLower": 2.15,
+            "maeRatioUpper": 3.293,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
             "overnight": {
               "model": {
-                "hours": 51,
-                "maeMw": 494.6,
-                "wapePct": 1.842,
-                "rmseMw": 656.6,
+                "hours": 53,
+                "maeMw": 515.3,
+                "wapePct": 1.912,
+                "rmseMw": 675.3,
                 "maxErrorMw": 2169.2
               },
               "tepco": {
-                "hours": 51,
-                "maeMw": 192.2,
-                "wapePct": 0.716,
-                "rmseMw": 262.3,
+                "hours": 53,
+                "maeMw": 191.7,
+                "wapePct": 0.711,
+                "rmseMw": 259.9,
                 "maxErrorMw": 900.0
               },
-              "maeRatio": 2.573
+              "maeRatio": 2.688
             },
             "morning": {
               "model": {
-                "hours": 64,
-                "maeMw": 1079.9,
-                "wapePct": 3.097,
-                "rmseMw": 1561.7,
+                "hours": 60,
+                "maeMw": 1108.2,
+                "wapePct": 3.129,
+                "rmseMw": 1602.6,
                 "maxErrorMw": 6450.0
               },
               "tepco": {
-                "hours": 64,
-                "maeMw": 489.2,
-                "wapePct": 1.403,
-                "rmseMw": 653.5,
+                "hours": 60,
+                "maeMw": 500.0,
+                "wapePct": 1.412,
+                "rmseMw": 667.2,
                 "maxErrorMw": 2240.0
               },
-              "maeRatio": 2.207
+              "maeRatio": 2.216
             },
             "daytime": {
               "model": {
-                "hours": 42,
-                "maeMw": 1369.5,
-                "wapePct": 3.877,
-                "rmseMw": 2073.8,
+                "hours": 40,
+                "maeMw": 1416.0,
+                "wapePct": 3.965,
+                "rmseMw": 2122.7,
                 "maxErrorMw": 8560.0
               },
               "tepco": {
-                "hours": 42,
-                "maeMw": 587.6,
-                "wapePct": 1.663,
-                "rmseMw": 854.6,
+                "hours": 40,
+                "maeMw": 600.2,
+                "wapePct": 1.681,
+                "rmseMw": 872.4,
                 "maxErrorMw": 2760.0
               },
-              "maeRatio": 2.331
+              "maeRatio": 2.359
             },
             "late_afternoon": {
               "model": {
-                "hours": 36,
-                "maeMw": 1326.9,
-                "wapePct": 3.57,
-                "rmseMw": 1801.6,
+                "hours": 35,
+                "maeMw": 1317.5,
+                "wapePct": 3.533,
+                "rmseMw": 1805.6,
                 "maxErrorMw": 4957.5
               },
               "tepco": {
-                "hours": 36,
-                "maeMw": 345.0,
-                "wapePct": 0.928,
-                "rmseMw": 462.8,
+                "hours": 35,
+                "maeMw": 344.9,
+                "wapePct": 0.925,
+                "rmseMw": 465.6,
                 "maxErrorMw": 1470.0
               },
-              "maeRatio": 3.846
+              "maeRatio": 3.82
             },
             "evening": {
               "model": {
-                "hours": 23,
-                "maeMw": 700.0,
-                "wapePct": 2.133,
-                "rmseMw": 823.8,
-                "maxErrorMw": 2079.8
+                "hours": 22,
+                "maeMw": 637.3,
+                "wapePct": 1.943,
+                "rmseMw": 716.1,
+                "maxErrorMw": 1250.0
               },
               "tepco": {
-                "hours": 23,
-                "maeMw": 220.4,
-                "wapePct": 0.672,
-                "rmseMw": 301.4,
+                "hours": 22,
+                "maeMw": 208.2,
+                "wapePct": 0.635,
+                "rmseMw": 289.9,
                 "maxErrorMw": 710.0
               },
-              "maeRatio": 3.176
+              "maeRatio": 3.061
             }
           }
         },
         "2_4h": {
-          "dates": 28,
+          "dates": 27,
           "model": {
-            "hours": 175,
-            "maeMw": 1413.6,
-            "wapePct": 4.157,
-            "rmseMw": 1976.8,
+            "hours": 169,
+            "maeMw": 1446.6,
+            "wapePct": 4.227,
+            "rmseMw": 2008.9,
             "maxErrorMw": 9385.5
           },
           "tepco": {
-            "hours": 175,
-            "maeMw": 520.2,
-            "wapePct": 1.53,
-            "rmseMw": 769.9,
+            "hours": 169,
+            "maeMw": 529.7,
+            "wapePct": 1.548,
+            "rmseMw": 781.0,
             "maxErrorMw": 3230.0
           },
-          "maeRatio": 2.717,
-          "wapeRatio": 2.717,
-          "rmseRatio": 2.568,
+          "maeRatio": 2.731,
+          "wapeRatio": 2.731,
+          "rmseRatio": 2.572,
           "maxErrorRatio": 2.906,
           "pairedDifference": {
-            "dates": 28,
-            "meanModelMinusTepcoAbsErrorMw": 822.2,
+            "dates": 27,
+            "meanModelMinusTepcoAbsErrorMw": 844.0,
             "confidenceLevel": 0.95,
-            "lowerMw": 560.6,
-            "upperMw": 1150.8,
-            "maeRatioLower": 2.186,
-            "maeRatioUpper": 3.382,
+            "lowerMw": 586.0,
+            "upperMw": 1212.6,
+            "maeRatioLower": 2.187,
+            "maeRatioUpper": 3.469,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
@@ -215,37 +215,37 @@
             },
             "morning": {
               "model": {
-                "hours": 65,
-                "maeMw": 1565.6,
-                "wapePct": 4.398,
-                "rmseMw": 1986.2,
+                "hours": 62,
+                "maeMw": 1617.2,
+                "wapePct": 4.496,
+                "rmseMw": 2030.2,
                 "maxErrorMw": 7278.5
               },
               "tepco": {
-                "hours": 65,
-                "maeMw": 575.2,
-                "wapePct": 1.616,
-                "rmseMw": 780.0,
+                "hours": 62,
+                "maeMw": 593.2,
+                "wapePct": 1.649,
+                "rmseMw": 795.4,
                 "maxErrorMw": 2530.0
               },
-              "maeRatio": 2.722
+              "maeRatio": 2.726
             },
             "daytime": {
               "model": {
-                "hours": 51,
-                "maeMw": 1890.4,
-                "wapePct": 5.267,
-                "rmseMw": 2684.9,
+                "hours": 48,
+                "maeMw": 1979.1,
+                "wapePct": 5.436,
+                "rmseMw": 2764.0,
                 "maxErrorMw": 9385.5
               },
               "tepco": {
-                "hours": 51,
-                "maeMw": 687.5,
-                "wapePct": 1.915,
-                "rmseMw": 1039.5,
+                "hours": 48,
+                "maeMw": 711.7,
+                "wapePct": 1.955,
+                "rmseMw": 1068.5,
                 "maxErrorMw": 3230.0
               },
-              "maeRatio": 2.75
+              "maeRatio": 2.781
             },
             "late_afternoon": {
               "model": {
@@ -284,33 +284,33 @@
           }
         },
         "4_8h": {
-          "dates": 28,
+          "dates": 27,
           "model": {
-            "hours": 250,
-            "maeMw": 1691.0,
-            "wapePct": 4.762,
-            "rmseMw": 2243.5,
+            "hours": 240,
+            "maeMw": 1727.8,
+            "wapePct": 4.831,
+            "rmseMw": 2280.3,
             "maxErrorMw": 9098.9
           },
           "tepco": {
-            "hours": 250,
-            "maeMw": 663.6,
-            "wapePct": 1.869,
-            "rmseMw": 938.2,
+            "hours": 240,
+            "maeMw": 676.5,
+            "wapePct": 1.891,
+            "rmseMw": 954.2,
             "maxErrorMw": 4190.0
           },
-          "maeRatio": 2.548,
-          "wapeRatio": 2.548,
-          "rmseRatio": 2.391,
+          "maeRatio": 2.554,
+          "wapeRatio": 2.555,
+          "rmseRatio": 2.39,
           "maxErrorRatio": 2.172,
           "pairedDifference": {
-            "dates": 28,
-            "meanModelMinusTepcoAbsErrorMw": 904.2,
+            "dates": 27,
+            "meanModelMinusTepcoAbsErrorMw": 920.9,
             "confidenceLevel": 0.95,
-            "lowerMw": 606.5,
-            "upperMw": 1249.5,
-            "maeRatioLower": 1.964,
-            "maeRatioUpper": 3.121,
+            "lowerMw": 623.8,
+            "upperMw": 1308.6,
+            "maeRatioLower": 1.957,
+            "maeRatioUpper": 3.175,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
@@ -333,102 +333,102 @@
             },
             "morning": {
               "model": {
-                "hours": 83,
-                "maeMw": 1540.6,
-                "wapePct": 4.268,
-                "rmseMw": 2101.0,
+                "hours": 82,
+                "maeMw": 1554.0,
+                "wapePct": 4.293,
+                "rmseMw": 2113.2,
                 "maxErrorMw": 7752.4
               },
               "tepco": {
-                "hours": 83,
-                "maeMw": 673.6,
-                "wapePct": 1.866,
-                "rmseMw": 877.8,
+                "hours": 82,
+                "maeMw": 679.8,
+                "wapePct": 1.878,
+                "rmseMw": 882.9,
                 "maxErrorMw": 2690.0
               },
-              "maeRatio": 2.287
+              "maeRatio": 2.286
             },
             "daytime": {
               "model": {
-                "hours": 91,
-                "maeMw": 2112.3,
-                "wapePct": 5.864,
-                "rmseMw": 2738.6,
+                "hours": 86,
+                "maeMw": 2209.6,
+                "wapePct": 6.053,
+                "rmseMw": 2814.7,
                 "maxErrorMw": 9098.9
               },
               "tepco": {
-                "hours": 91,
-                "maeMw": 802.2,
-                "wapePct": 2.227,
-                "rmseMw": 1130.1,
+                "hours": 86,
+                "maeMw": 820.5,
+                "wapePct": 2.247,
+                "rmseMw": 1156.1,
                 "maxErrorMw": 4190.0
               },
-              "maeRatio": 2.633
+              "maeRatio": 2.693
             },
             "late_afternoon": {
               "model": {
-                "hours": 46,
-                "maeMw": 1444.8,
-                "wapePct": 4.015,
-                "rmseMw": 1833.3,
+                "hours": 43,
+                "maeMw": 1467.8,
+                "wapePct": 4.045,
+                "rmseMw": 1868.0,
                 "maxErrorMw": 4053.5
               },
               "tepco": {
-                "hours": 46,
-                "maeMw": 584.1,
-                "wapePct": 1.623,
-                "rmseMw": 867.8,
+                "hours": 43,
+                "maeMw": 612.1,
+                "wapePct": 1.687,
+                "rmseMw": 895.8,
                 "maxErrorMw": 2540.0
               },
-              "maeRatio": 2.474
+              "maeRatio": 2.398
             },
             "evening": {
               "model": {
-                "hours": 25,
-                "maeMw": 1252.8,
-                "wapePct": 3.894,
-                "rmseMw": 1390.6,
+                "hours": 24,
+                "maeMw": 1217.2,
+                "wapePct": 3.787,
+                "rmseMw": 1352.5,
                 "maxErrorMw": 2332.4
               },
               "tepco": {
-                "hours": 25,
-                "maeMw": 306.0,
-                "wapePct": 0.951,
-                "rmseMw": 384.4,
+                "hours": 24,
+                "maeMw": 302.5,
+                "wapePct": 0.941,
+                "rmseMw": 384.1,
                 "maxErrorMw": 820.0
               },
-              "maeRatio": 4.094
+              "maeRatio": 4.024
             }
           }
         },
         "8_24h": {
-          "dates": 26,
+          "dates": 25,
           "model": {
-            "hours": 208,
-            "maeMw": 1797.0,
-            "wapePct": 4.96,
-            "rmseMw": 2448.6,
+            "hours": 202,
+            "maeMw": 1823.1,
+            "wapePct": 5.009,
+            "rmseMw": 2477.0,
             "maxErrorMw": 9780.1
           },
           "tepco": {
-            "hours": 208,
-            "maeMw": 721.4,
-            "wapePct": 1.991,
-            "rmseMw": 1005.5,
+            "hours": 202,
+            "maeMw": 722.2,
+            "wapePct": 1.984,
+            "rmseMw": 1012.4,
             "maxErrorMw": 4320.0
           },
-          "maeRatio": 2.491,
-          "wapeRatio": 2.491,
-          "rmseRatio": 2.435,
+          "maeRatio": 2.524,
+          "wapeRatio": 2.525,
+          "rmseRatio": 2.447,
           "maxErrorRatio": 2.264,
           "pairedDifference": {
-            "dates": 26,
-            "meanModelMinusTepcoAbsErrorMw": 1099.4,
+            "dates": 25,
+            "meanModelMinusTepcoAbsErrorMw": 1134.4,
             "confidenceLevel": 0.95,
-            "lowerMw": 623.8,
-            "upperMw": 1656.9,
-            "maeRatioLower": 1.827,
-            "maeRatioUpper": 3.596,
+            "lowerMw": 650.8,
+            "upperMw": 1707.7,
+            "maeRatioLower": 1.869,
+            "maeRatioUpper": 3.72,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
@@ -468,54 +468,54 @@
             },
             "daytime": {
               "model": {
-                "hours": 93,
-                "maeMw": 2157.9,
-                "wapePct": 5.885,
-                "rmseMw": 2862.9,
+                "hours": 91,
+                "maeMw": 2198.5,
+                "wapePct": 5.963,
+                "rmseMw": 2893.8,
                 "maxErrorMw": 9780.1
               },
               "tepco": {
-                "hours": 93,
-                "maeMw": 809.0,
-                "wapePct": 2.206,
-                "rmseMw": 1166.6,
+                "hours": 91,
+                "maeMw": 813.7,
+                "wapePct": 2.207,
+                "rmseMw": 1176.0,
                 "maxErrorMw": 4320.0
               },
-              "maeRatio": 2.667
+              "maeRatio": 2.702
             },
             "late_afternoon": {
               "model": {
-                "hours": 63,
-                "maeMw": 1569.9,
-                "wapePct": 4.268,
-                "rmseMw": 2025.1,
+                "hours": 60,
+                "maeMw": 1600.2,
+                "wapePct": 4.32,
+                "rmseMw": 2060.7,
                 "maxErrorMw": 5818.8
               },
               "tepco": {
-                "hours": 63,
-                "maeMw": 758.3,
-                "wapePct": 2.061,
-                "rmseMw": 984.2,
+                "hours": 60,
+                "maeMw": 763.2,
+                "wapePct": 2.06,
+                "rmseMw": 995.7,
                 "maxErrorMw": 3430.0
               },
-              "maeRatio": 2.07
+              "maeRatio": 2.097
             },
             "evening": {
               "model": {
-                "hours": 37,
-                "maeMw": 1109.2,
-                "wapePct": 3.351,
-                "rmseMw": 1244.7,
+                "hours": 36,
+                "maeMw": 1084.7,
+                "wapePct": 3.277,
+                "rmseMw": 1217.6,
                 "maxErrorMw": 2043.0
               },
               "tepco": {
-                "hours": 37,
-                "maeMw": 416.5,
-                "wapePct": 1.258,
-                "rmseMw": 500.6,
+                "hours": 36,
+                "maeMw": 400.3,
+                "wapePct": 1.209,
+                "rmseMw": 479.4,
                 "maxErrorMw": 1000.0
               },
-              "maeRatio": 2.663
+              "maeRatio": 2.71
             }
           }
         }
@@ -523,8 +523,8 @@
     },
     "84d": {
       "period": {
-        "start": "2026-09-24",
-        "end": "2026-12-26",
+        "start": "2026-09-25",
+        "end": "2026-12-27",
         "days": 84,
         "requestedDays": 84
       },
@@ -532,385 +532,385 @@
         "0_2h": {
           "dates": 84,
           "model": {
-            "hours": 1078,
-            "maeMw": 658.9,
-            "wapePct": 2.259,
-            "rmseMw": 977.1,
+            "hours": 1057,
+            "maeMw": 662.8,
+            "wapePct": 2.275,
+            "rmseMw": 984.1,
             "maxErrorMw": 8560.0
           },
           "tepco": {
-            "hours": 1078,
-            "maeMw": 323.6,
-            "wapePct": 1.109,
-            "rmseMw": 470.3,
+            "hours": 1057,
+            "maeMw": 324.7,
+            "wapePct": 1.115,
+            "rmseMw": 471.9,
             "maxErrorMw": 2760.0
           },
-          "maeRatio": 2.036,
-          "wapeRatio": 2.037,
-          "rmseRatio": 2.078,
+          "maeRatio": 2.041,
+          "wapeRatio": 2.04,
+          "rmseRatio": 2.085,
           "maxErrorRatio": 3.101,
           "pairedDifference": {
             "dates": 84,
-            "meanModelMinusTepcoAbsErrorMw": 391.0,
+            "meanModelMinusTepcoAbsErrorMw": 398.2,
             "confidenceLevel": 0.95,
-            "lowerMw": 314.3,
-            "upperMw": 480.3,
-            "maeRatioLower": 1.942,
-            "maeRatioUpper": 2.412,
+            "lowerMw": 314.8,
+            "upperMw": 492.9,
+            "maeRatioLower": 1.945,
+            "maeRatioUpper": 2.447,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
             "overnight": {
               "model": {
-                "hours": 247,
-                "maeMw": 329.6,
-                "wapePct": 1.414,
-                "rmseMw": 445.4,
+                "hours": 244,
+                "maeMw": 329.4,
+                "wapePct": 1.408,
+                "rmseMw": 446.7,
                 "maxErrorMw": 2169.2
               },
               "tepco": {
-                "hours": 247,
-                "maeMw": 131.8,
-                "wapePct": 0.565,
-                "rmseMw": 178.5,
+                "hours": 244,
+                "maeMw": 130.6,
+                "wapePct": 0.558,
+                "rmseMw": 177.4,
                 "maxErrorMw": 900.0
               },
-              "maeRatio": 2.501
+              "maeRatio": 2.522
             },
             "morning": {
               "model": {
-                "hours": 263,
-                "maeMw": 829.4,
-                "wapePct": 2.768,
-                "rmseMw": 1156.6,
+                "hours": 258,
+                "maeMw": 834.0,
+                "wapePct": 2.783,
+                "rmseMw": 1163.9,
                 "maxErrorMw": 6450.0
               },
               "tepco": {
-                "hours": 263,
-                "maeMw": 448.4,
-                "wapePct": 1.497,
-                "rmseMw": 595.5,
+                "hours": 258,
+                "maeMw": 451.3,
+                "wapePct": 1.506,
+                "rmseMw": 598.3,
                 "maxErrorMw": 2240.0
               },
-              "maeRatio": 1.85
+              "maeRatio": 1.848
             },
             "daytime": {
               "model": {
-                "hours": 256,
-                "maeMw": 826.5,
-                "wapePct": 2.584,
-                "rmseMw": 1218.7,
+                "hours": 251,
+                "maeMw": 832.9,
+                "wapePct": 2.614,
+                "rmseMw": 1228.4,
                 "maxErrorMw": 8560.0
               },
               "tepco": {
-                "hours": 256,
-                "maeMw": 501.1,
-                "wapePct": 1.567,
-                "rmseMw": 657.1,
+                "hours": 251,
+                "maeMw": 502.8,
+                "wapePct": 1.578,
+                "rmseMw": 658.4,
                 "maxErrorMw": 2760.0
               },
-              "maeRatio": 1.649
+              "maeRatio": 1.657
             },
             "late_afternoon": {
               "model": {
-                "hours": 147,
-                "maeMw": 747.0,
-                "wapePct": 2.282,
-                "rmseMw": 1090.2,
+                "hours": 144,
+                "maeMw": 756.0,
+                "wapePct": 2.316,
+                "rmseMw": 1100.4,
                 "maxErrorMw": 4957.5
               },
               "tepco": {
-                "hours": 147,
-                "maeMw": 266.1,
-                "wapePct": 0.813,
-                "rmseMw": 346.1,
+                "hours": 144,
+                "maeMw": 268.9,
+                "wapePct": 0.824,
+                "rmseMw": 348.8,
                 "maxErrorMw": 1470.0
               },
-              "maeRatio": 2.807
+              "maeRatio": 2.811
             },
             "evening": {
               "model": {
-                "hours": 165,
-                "maeMw": 541.6,
-                "wapePct": 1.859,
-                "rmseMw": 667.9,
+                "hours": 160,
+                "maeMw": 544.7,
+                "wapePct": 1.873,
+                "rmseMw": 672.5,
                 "maxErrorMw": 2079.8
               },
               "tepco": {
-                "hours": 165,
-                "maeMw": 187.5,
-                "wapePct": 0.643,
-                "rmseMw": 235.8,
+                "hours": 160,
+                "maeMw": 187.8,
+                "wapePct": 0.646,
+                "rmseMw": 236.8,
                 "maxErrorMw": 710.0
               },
-              "maeRatio": 2.889
+              "maeRatio": 2.9
             }
           }
         },
         "2_4h": {
-          "dates": 84,
+          "dates": 83,
           "model": {
-            "hours": 942,
-            "maeMw": 861.4,
-            "wapePct": 2.904,
-            "rmseMw": 1246.4,
+            "hours": 921,
+            "maeMw": 868.5,
+            "wapePct": 2.933,
+            "rmseMw": 1256.9,
             "maxErrorMw": 9385.5
           },
           "tepco": {
-            "hours": 942,
-            "maeMw": 410.1,
-            "wapePct": 1.383,
-            "rmseMw": 601.3,
+            "hours": 921,
+            "maeMw": 410.3,
+            "wapePct": 1.386,
+            "rmseMw": 602.9,
             "maxErrorMw": 3230.0
           },
-          "maeRatio": 2.1,
-          "wapeRatio": 2.1,
-          "rmseRatio": 2.073,
+          "maeRatio": 2.117,
+          "wapeRatio": 2.116,
+          "rmseRatio": 2.085,
           "maxErrorRatio": 2.906,
           "pairedDifference": {
-            "dates": 84,
-            "meanModelMinusTepcoAbsErrorMw": 538.4,
+            "dates": 83,
+            "meanModelMinusTepcoAbsErrorMw": 543.1,
             "confidenceLevel": 0.95,
-            "lowerMw": 423.1,
-            "upperMw": 665.7,
-            "maeRatioLower": 1.997,
-            "maeRatioUpper": 2.565,
+            "lowerMw": 426.3,
+            "upperMw": 677.0,
+            "maeRatioLower": 2.011,
+            "maeRatioUpper": 2.588,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
             "overnight": {
               "model": {
-                "hours": 145,
-                "maeMw": 373.9,
-                "wapePct": 1.588,
-                "rmseMw": 492.1,
+                "hours": 142,
+                "maeMw": 365.7,
+                "wapePct": 1.551,
+                "rmseMw": 484.5,
                 "maxErrorMw": 1697.8
               },
               "tepco": {
-                "hours": 145,
-                "maeMw": 182.7,
-                "wapePct": 0.776,
-                "rmseMw": 243.8,
+                "hours": 142,
+                "maeMw": 176.2,
+                "wapePct": 0.747,
+                "rmseMw": 235.3,
                 "maxErrorMw": 820.0
               },
-              "maeRatio": 2.047
+              "maeRatio": 2.075
             },
             "morning": {
               "model": {
-                "hours": 290,
-                "maeMw": 961.6,
-                "wapePct": 3.209,
-                "rmseMw": 1299.4,
+                "hours": 285,
+                "maeMw": 965.3,
+                "wapePct": 3.221,
+                "rmseMw": 1306.2,
                 "maxErrorMw": 7278.5
               },
               "tepco": {
-                "hours": 290,
-                "maeMw": 486.9,
-                "wapePct": 1.625,
-                "rmseMw": 657.7,
+                "hours": 285,
+                "maeMw": 488.2,
+                "wapePct": 1.629,
+                "rmseMw": 660.0,
                 "maxErrorMw": 2530.0
               },
-              "maeRatio": 1.975
+              "maeRatio": 1.977
             },
             "daytime": {
               "model": {
-                "hours": 239,
-                "maeMw": 1211.6,
-                "wapePct": 3.712,
-                "rmseMw": 1733.3,
+                "hours": 234,
+                "maeMw": 1230.2,
+                "wapePct": 3.782,
+                "rmseMw": 1750.8,
                 "maxErrorMw": 9385.5
               },
               "tepco": {
-                "hours": 239,
-                "maeMw": 602.9,
-                "wapePct": 1.847,
-                "rmseMw": 849.8,
+                "hours": 234,
+                "maeMw": 601.0,
+                "wapePct": 1.848,
+                "rmseMw": 850.3,
                 "maxErrorMw": 3230.0
               },
-              "maeRatio": 2.01
+              "maeRatio": 2.047
             },
             "late_afternoon": {
               "model": {
-                "hours": 118,
-                "maeMw": 853.4,
-                "wapePct": 2.673,
-                "rmseMw": 1090.5,
+                "hours": 115,
+                "maeMw": 865.1,
+                "wapePct": 2.721,
+                "rmseMw": 1102.2,
                 "maxErrorMw": 2875.4
               },
               "tepco": {
-                "hours": 118,
-                "maeMw": 341.2,
-                "wapePct": 1.069,
-                "rmseMw": 426.5,
+                "hours": 115,
+                "maeMw": 348.3,
+                "wapePct": 1.096,
+                "rmseMw": 431.8,
                 "maxErrorMw": 1390.0
               },
-              "maeRatio": 2.501
+              "maeRatio": 2.484
             },
             "evening": {
               "model": {
-                "hours": 150,
-                "maeMw": 587.1,
-                "wapePct": 2.064,
-                "rmseMw": 731.9,
+                "hours": 145,
+                "maeMw": 589.7,
+                "wapePct": 2.079,
+                "rmseMw": 735.8,
                 "maxErrorMw": 2434.2
               },
               "tepco": {
-                "hours": 150,
-                "maeMw": 228.5,
-                "wapePct": 0.803,
-                "rmseMw": 288.3,
+                "hours": 145,
+                "maeMw": 228.0,
+                "wapePct": 0.804,
+                "rmseMw": 289.4,
                 "maxErrorMw": 960.0
               },
-              "maeRatio": 2.569
+              "maeRatio": 2.586
             }
           }
         },
         "4_8h": {
-          "dates": 84,
+          "dates": 83,
           "model": {
-            "hours": 1072,
-            "maeMw": 1037.4,
-            "wapePct": 3.341,
-            "rmseMw": 1461.4,
+            "hours": 1053,
+            "maeMw": 1046.7,
+            "wapePct": 3.375,
+            "rmseMw": 1472.1,
             "maxErrorMw": 9098.9
           },
           "tepco": {
-            "hours": 1072,
-            "maeMw": 499.2,
-            "wapePct": 1.608,
-            "rmseMw": 716.7,
+            "hours": 1053,
+            "maeMw": 500.2,
+            "wapePct": 1.613,
+            "rmseMw": 718.8,
             "maxErrorMw": 4190.0
           },
-          "maeRatio": 2.078,
-          "wapeRatio": 2.078,
-          "rmseRatio": 2.039,
+          "maeRatio": 2.093,
+          "wapeRatio": 2.092,
+          "rmseRatio": 2.048,
           "maxErrorRatio": 2.172,
           "pairedDifference": {
-            "dates": 84,
-            "meanModelMinusTepcoAbsErrorMw": 574.8,
+            "dates": 83,
+            "meanModelMinusTepcoAbsErrorMw": 580.9,
             "confidenceLevel": 0.95,
-            "lowerMw": 444.2,
-            "upperMw": 723.3,
-            "maeRatioLower": 1.86,
-            "maeRatioUpper": 2.449,
+            "lowerMw": 452.0,
+            "upperMw": 733.8,
+            "maeRatioLower": 1.871,
+            "maeRatioUpper": 2.479,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
             "overnight": {
               "model": {
-                "hours": 40,
-                "maeMw": 408.2,
-                "wapePct": 1.73,
-                "rmseMw": 564.2,
+                "hours": 39,
+                "maeMw": 400.4,
+                "wapePct": 1.695,
+                "rmseMw": 559.9,
                 "maxErrorMw": 1889.5
               },
               "tepco": {
-                "hours": 40,
-                "maeMw": 211.0,
-                "wapePct": 0.894,
-                "rmseMw": 296.0,
+                "hours": 39,
+                "maeMw": 196.7,
+                "wapePct": 0.833,
+                "rmseMw": 273.3,
                 "maxErrorMw": 820.0
               },
-              "maeRatio": 1.935
+              "maeRatio": 2.036
             },
             "morning": {
               "model": {
-                "hours": 302,
-                "maeMw": 1031.7,
-                "wapePct": 3.407,
-                "rmseMw": 1424.3,
+                "hours": 297,
+                "maeMw": 1038.5,
+                "wapePct": 3.429,
+                "rmseMw": 1432.3,
                 "maxErrorMw": 7752.4
               },
               "tepco": {
-                "hours": 302,
-                "maeMw": 541.9,
-                "wapePct": 1.789,
-                "rmseMw": 724.2,
+                "hours": 297,
+                "maeMw": 543.3,
+                "wapePct": 1.794,
+                "rmseMw": 726.5,
                 "maxErrorMw": 2690.0
               },
-              "maeRatio": 1.904
+              "maeRatio": 1.911
             },
             "daytime": {
               "model": {
-                "hours": 348,
-                "maeMw": 1327.3,
-                "wapePct": 4.078,
-                "rmseMw": 1845.5,
+                "hours": 343,
+                "maeMw": 1340.4,
+                "wapePct": 4.128,
+                "rmseMw": 1857.9,
                 "maxErrorMw": 9098.9
               },
               "tepco": {
-                "hours": 348,
-                "maeMw": 660.0,
-                "wapePct": 2.028,
-                "rmseMw": 927.0,
+                "hours": 343,
+                "maeMw": 657.6,
+                "wapePct": 2.025,
+                "rmseMw": 927.5,
                 "maxErrorMw": 4190.0
               },
-              "maeRatio": 2.011
+              "maeRatio": 2.038
             },
             "late_afternoon": {
               "model": {
-                "hours": 209,
-                "maeMw": 977.7,
-                "wapePct": 2.975,
-                "rmseMw": 1293.1,
+                "hours": 206,
+                "maeMw": 987.3,
+                "wapePct": 3.01,
+                "rmseMw": 1301.7,
                 "maxErrorMw": 4053.5
               },
               "tepco": {
-                "hours": 209,
-                "maeMw": 430.7,
-                "wapePct": 1.311,
-                "rmseMw": 588.4,
+                "hours": 206,
+                "maeMw": 435.5,
+                "wapePct": 1.328,
+                "rmseMw": 592.5,
                 "maxErrorMw": 2540.0
               },
-              "maeRatio": 2.27
+              "maeRatio": 2.267
             },
             "evening": {
               "model": {
-                "hours": 173,
-                "maeMw": 681.7,
-                "wapePct": 2.358,
-                "rmseMw": 865.2,
+                "hours": 168,
+                "maeMw": 684.7,
+                "wapePct": 2.372,
+                "rmseMw": 871.1,
                 "maxErrorMw": 2332.4
               },
               "tepco": {
-                "hours": 173,
-                "maeMw": 250.9,
-                "wapePct": 0.868,
-                "rmseMw": 316.3,
+                "hours": 168,
+                "maeMw": 252.7,
+                "wapePct": 0.876,
+                "rmseMw": 318.7,
                 "maxErrorMw": 830.0
               },
-              "maeRatio": 2.717
+              "maeRatio": 2.71
             }
           }
         },
         "8_24h": {
-          "dates": 82,
+          "dates": 81,
           "model": {
-            "hours": 820,
-            "maeMw": 1141.6,
-            "wapePct": 3.575,
-            "rmseMw": 1615.5,
+            "hours": 805,
+            "maeMw": 1153.5,
+            "wapePct": 3.618,
+            "rmseMw": 1628.6,
             "maxErrorMw": 9780.1
           },
           "tepco": {
-            "hours": 820,
-            "maeMw": 541.5,
-            "wapePct": 1.696,
-            "rmseMw": 767.4,
+            "hours": 805,
+            "maeMw": 542.7,
+            "wapePct": 1.702,
+            "rmseMw": 770.1,
             "maxErrorMw": 4320.0
           },
-          "maeRatio": 2.108,
-          "wapeRatio": 2.108,
-          "rmseRatio": 2.105,
+          "maeRatio": 2.125,
+          "wapeRatio": 2.126,
+          "rmseRatio": 2.115,
           "maxErrorRatio": 2.264,
           "pairedDifference": {
-            "dates": 82,
-            "meanModelMinusTepcoAbsErrorMw": 666.6,
+            "dates": 81,
+            "meanModelMinusTepcoAbsErrorMw": 674.6,
             "confidenceLevel": 0.95,
-            "lowerMw": 485.2,
-            "upperMw": 883.9,
-            "maeRatioLower": 1.85,
-            "maeRatioUpper": 2.652,
+            "lowerMw": 497.7,
+            "upperMw": 902.7,
+            "maeRatioLower": 1.865,
+            "maeRatioUpper": 2.676,
             "method": "date_block_bootstrap"
           },
           "timeBands": {
@@ -933,71 +933,71 @@
             },
             "morning": {
               "model": {
-                "hours": 87,
-                "maeMw": 1137.6,
-                "wapePct": 3.585,
-                "rmseMw": 1744.0,
+                "hours": 85,
+                "maeMw": 1144.7,
+                "wapePct": 3.614,
+                "rmseMw": 1759.6,
                 "maxErrorMw": 8491.7
               },
               "tepco": {
-                "hours": 87,
-                "maeMw": 626.1,
-                "wapePct": 1.973,
-                "rmseMw": 797.7,
+                "hours": 85,
+                "maeMw": 629.3,
+                "wapePct": 1.987,
+                "rmseMw": 801.6,
                 "maxErrorMw": 2440.0
               },
-              "maeRatio": 1.817
+              "maeRatio": 1.819
             },
             "daytime": {
               "model": {
-                "hours": 327,
-                "maeMw": 1365.8,
-                "wapePct": 4.196,
-                "rmseMw": 1933.4,
+                "hours": 322,
+                "maeMw": 1379.4,
+                "wapePct": 4.249,
+                "rmseMw": 1947.1,
                 "maxErrorMw": 9780.1
               },
               "tepco": {
-                "hours": 327,
-                "maeMw": 662.1,
-                "wapePct": 2.034,
-                "rmseMw": 936.7,
+                "hours": 322,
+                "maeMw": 659.5,
+                "wapePct": 2.032,
+                "rmseMw": 937.8,
                 "maxErrorMw": 4320.0
               },
-              "maeRatio": 2.063
+              "maeRatio": 2.092
             },
             "late_afternoon": {
               "model": {
-                "hours": 220,
-                "maeMw": 1139.4,
-                "wapePct": 3.423,
-                "rmseMw": 1500.2,
+                "hours": 217,
+                "maeMw": 1149.9,
+                "wapePct": 3.46,
+                "rmseMw": 1509.6,
                 "maxErrorMw": 5818.8
               },
               "tepco": {
-                "hours": 220,
-                "maeMw": 525.6,
-                "wapePct": 1.579,
-                "rmseMw": 708.8,
+                "hours": 217,
+                "maeMw": 526.4,
+                "wapePct": 1.584,
+                "rmseMw": 711.0,
                 "maxErrorMw": 3430.0
               },
-              "maeRatio": 2.168
+              "maeRatio": 2.184
             },
             "evening": {
               "model": {
-                "hours": 186,
-                "maeMw": 752.0,
-                "wapePct": 2.562,
-                "rmseMw": 921.8,
+                "hours": 181,
+                "maeMw": 760.4,
+                "wapePct": 2.594,
+                "rmseMw": 930.0,
                 "maxErrorMw": 2716.6
               },
               "tepco": {
-                "hours": 186,
-                "maeMw": 308.6,
-                "wapePct": 1.051,
-                "rmseMw": 401.9,
+                "hours": 181,
+                "maeMw": 313.6,
+                "wapePct": 1.07,
+                "rmseMw": 406.5,
                 "maxErrorMw": 1230.0
               },
-              "maeRatio": 2.437
+              "maeRatio": 2.425
             }
           }
         }
@@ -1009,12 +1009,12 @@
     "passed": false,
     "failures": [
       "28d.0_2h.insufficient_hours",
-      "28d.2_4h.insufficient_hours",
-      "28d.4_8h.insufficient_hours",
+      "28d.2_4h.insufficient_days",
+      "28d.4_8h.insufficient_days",
       "28d.8_24h.insufficient_days",
       "84d.0_2h.insufficient_hours",
-      "84d.2_4h.insufficient_hours",
-      "84d.4_8h.insufficient_hours",
+      "84d.2_4h.insufficient_days",
+      "84d.4_8h.insufficient_days",
       "84d.8_24h.insufficient_days"
     ],
     "thresholds": {
