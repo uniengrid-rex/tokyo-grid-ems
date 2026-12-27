@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-27T09:53:38+09:00",
+  "generatedAt": "2026-12-27T16:25:00+09:00",
   "retentionDays": 21,
   "maxPerDay": 16,
   "dates": [
@@ -588,12 +588,12 @@
     {
       "date": "2026-12-27",
       "path": "forecast_snapshots/2026-12-27/index.json",
-      "snapshotCount": 14,
+      "snapshotCount": 15,
       "latest": {
         "targetDate": "2026-12-27",
-        "generatedAt": "2026-12-27T09:53:38+09:00",
+        "generatedAt": "2026-12-27T16:25:00+09:00",
         "runType": "intraday",
-        "path": "forecast_snapshots/2026-12-27/2026-12-27T09-53-38-09-00.json",
+        "path": "forecast_snapshots/2026-12-27/2026-12-27T16-25-00-09-00.json",
         "model": {
           "name": "lgbm_quantile_q50_intraday_residual",
           "version": "mvp-1",
@@ -609,20 +609,20 @@
             "p95Upper": 39369.2
           }
         },
-        "observedActualHoursAtGeneration": 8,
+        "observedActualHoursAtGeneration": 16,
         "fallbackActualHoursAtGeneration": 0,
-        "lastObservedActualHour": 7
+        "lastObservedActualHour": 15
       }
     },
     {
       "date": "2026-12-28",
       "path": "forecast_snapshots/2026-12-28/index.json",
-      "snapshotCount": 6,
+      "snapshotCount": 7,
       "latest": {
         "targetDate": "2026-12-28",
-        "generatedAt": "2026-12-27T09:53:38+09:00",
+        "generatedAt": "2026-12-27T16:25:00+09:00",
         "runType": "intraday",
-        "path": "forecast_snapshots/2026-12-28/2026-12-27T09-53-38-09-00.json",
+        "path": "forecast_snapshots/2026-12-28/2026-12-27T16-25-00-09-00.json",
         "model": {
           "name": "lgbm_quantile_q50",
           "version": "mvp-1",
@@ -631,11 +631,11 @@
           "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
         },
         "peak": {
-          "forecastMw": 41247.8,
+          "forecastMw": 41871.3,
           "at": "2026-12-28T09:00:00+09:00",
           "interval": {
-            "p95Lower": 37497.8,
-            "p95Upper": 44997.8
+            "p95Lower": 38121.3,
+            "p95Upper": 45621.3
           }
         },
         "observedActualHoursAtGeneration": 0,
