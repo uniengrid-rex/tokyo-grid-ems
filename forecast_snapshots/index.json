@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-30T06:38:04+09:00",
+  "generatedAt": "2026-12-30T06:49:58+09:00",
   "retentionDays": 21,
   "maxPerDay": 16,
   "dates": [
@@ -588,12 +588,12 @@
     {
       "date": "2026-12-30",
       "path": "forecast_snapshots/2026-12-30/index.json",
-      "snapshotCount": 10,
+      "snapshotCount": 11,
       "latest": {
         "targetDate": "2026-12-30",
-        "generatedAt": "2026-12-30T06:38:04+09:00",
+        "generatedAt": "2026-12-30T06:49:58+09:00",
         "runType": "intraday",
-        "path": "forecast_snapshots/2026-12-30/2026-12-30T06-38-04-09-00.json",
+        "path": "forecast_snapshots/2026-12-30/2026-12-30T06-49-58-09-00.json",
         "model": {
           "name": "lgbm_quantile_q50_intraday_residual",
           "version": "mvp-1",
@@ -602,11 +602,11 @@
           "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
         },
         "peak": {
-          "forecastMw": 34482.0,
+          "forecastMw": 34492.3,
           "at": "2026-12-30T20:00:00+09:00",
           "interval": {
-            "p95Lower": 30732.0,
-            "p95Upper": 38232.0
+            "p95Lower": 30742.3,
+            "p95Upper": 38242.3
           }
         },
         "observedActualHoursAtGeneration": 6,
@@ -617,12 +617,12 @@
     {
       "date": "2026-12-31",
       "path": "forecast_snapshots/2026-12-31/index.json",
-      "snapshotCount": 2,
+      "snapshotCount": 3,
       "latest": {
         "targetDate": "2026-12-31",
-        "generatedAt": "2026-12-30T06:38:04+09:00",
+        "generatedAt": "2026-12-30T06:49:58+09:00",
         "runType": "intraday",
-        "path": "forecast_snapshots/2026-12-31/2026-12-30T06-38-04-09-00.json",
+        "path": "forecast_snapshots/2026-12-31/2026-12-30T06-49-58-09-00.json",
         "model": {
           "name": "lgbm_quantile_q50",
           "version": "mvp-1",
@@ -631,11 +631,11 @@
           "artifactSha256": "c2914b699dc306c61c6eb8f777d99fdebf1f7336dbf83bd01d851156e8b0cdd3"
         },
         "peak": {
-          "forecastMw": 34875.6,
-          "at": "2026-12-31T18:00:00+09:00",
+          "forecastMw": 34920.9,
+          "at": "2026-12-31T19:00:00+09:00",
           "interval": {
-            "p95Lower": 31870.5,
-            "p95Upper": 38625.6
+            "p95Lower": 31254.7,
+            "p95Upper": 38670.9
           }
         },
         "observedActualHoursAtGeneration": 0,
