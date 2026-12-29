@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-29T19:44:27+09:00",
+  "generatedAt": "2026-12-30T03:10:05+09:00",
   "availability": "ok",
   "latest": {
     "schemaVersion": "1.0.0",
     "timezone": "Asia/Tokyo",
-    "generatedAt": "2026-12-29T19:44:27+09:00",
+    "generatedAt": "2026-12-30T03:10:05+09:00",
     "date": "2026-12-28",
     "availability": "ok",
     "model": {
@@ -229,65 +229,6 @@
     ]
   },
   "reports": [
-    {
-      "date": "2026-12-15",
-      "availability": "ok",
-      "model": {
-        "name": "lgbm_quantile_q50_intraday_residual",
-        "family": "lgbm_quantile_q50"
-      },
-      "summary": {
-        "comparableHours": 21,
-        "modelMaeMw": 592.3,
-        "tepcoMaeMw": 303.8,
-        "modelWapePct": 1.66,
-        "tepcoWapePct": 0.85,
-        "modelRmseMw": 697.2,
-        "tepcoRmseMw": 380.0,
-        "modelMaxErrorMw": 1183.6,
-        "tepcoMaxErrorMw": 840.0,
-        "modelMaxErrorHour": 9,
-        "tepcoMaxErrorHour": 14,
-        "maeGapMw": 288.5,
-        "wapeGapPct": 0.81,
-        "verdict": "tepco_better",
-        "modelWins": 6,
-        "tepcoWins": 15,
-        "ties": 0,
-        "modelAdvantageHours": 6,
-        "tepcoAdvantageHours": 15,
-        "equalHours": 0,
-        "modelAdvantageRate": 0.286
-      },
-      "insights": [
-        {
-          "code": "tepco_closer_overall",
-          "severity": "warning",
-          "title": "TEPCO was closer overall.",
-          "evidence": {
-            "maeGapMw": 288.5,
-            "wapeGapPct": 0.81
-          }
-        },
-        {
-          "code": "afternoon_plateau_underestimated",
-          "severity": "warning",
-          "title": "Late afternoon demand stayed higher than the model expected.",
-          "evidence": {
-            "band": "16-18",
-            "modelBiasMw": -645.4
-          }
-        },
-        {
-          "code": "peak_timing_miss",
-          "severity": "warning",
-          "title": "The model peak occurred at a different hour than the actual peak.",
-          "evidence": {
-            "timeErrorHours": -8
-          }
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "availability": "ok",
